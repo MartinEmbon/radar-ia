@@ -1,0 +1,27 @@
+Martín, esta es la clase del día del curso. Hoy toca la lección uno de nueve: De autocompletar a agentes, las olas y los niveles. Es la primera del curso Design how developers and architects work with AI, de Mehmet Ozkaya, así que es el punto de partida de todo lo que viene.
+
+Arranquemos por las olas. La IA llegó a los equipos en cuatro olas. Las primeras son autocompletado y chat: la persona hace el trabajo y la IA le ayuda a tipear. Las siguientes son los agentes y los equipos nativos de IA. Ahí el agente planifica, edita archivos y corre chequeos por su cuenta. Y la idea fuerte de la lección es que en esa segunda etapa no alcanza con cambiar la herramienta: tienen que cambiar el equipo y el proceso.
+
+Para ubicarse, el curso usa la escala de Dan Shapiro, que va de cero a cinco y está inspirada en los niveles de los autos autónomos.
+
+El nivel cero es lo que Shapiro llama autocompletado picante: la IA sugiere las próximas palabras. El nivel uno es la IA como pasante: le das tareas chicas, por ejemplo un test unitario, y lo importante lo sigue escribiendo la persona. El nivel dos es la IA como socio junior: hacés pair programming todo el día y revisás cada línea. Según Shapiro, la mayoría de los desarrolladores que se dicen nativos de IA están en este nivel.
+
+El nivel tres es donde aparece el problema. La IA escribe la mayor parte del código y la persona pasa a ser revisora a tiempo completo. Surge el cuello de botella de revisión: la IA produce cambios más rápido de lo que una persona puede leerlos, y entonces el trabajo no llega antes a producción. Pensalo así: si un agente te deja diez cambios en una mañana y vos podés leer con cuidado dos, el resto se acumula esperando.
+
+El nivel cuatro cambia el rol. La persona escribe las specs y los planes, los agentes construyen durante períodos largos, y la persona verifica resultados, por ejemplo que pasen los tests. Se parece más a un product manager que a un developer. Ahí empieza la forma de trabajo nativa de IA.
+
+El nivel cinco es la fábrica oscura: entran specs, sale software y nadie revisa el código. El curso lo deja claro: está lejos de lo que una empresa necesita hoy para sus sistemas core.
+
+El caso de ejemplo del curso es eShop, una tienda online con un equipo Scrum de nueve personas. Hoy están entre el nivel uno y el dos: tienen licencias de asistentes, pero trabajan igual que antes. La meta del curso es llevarlos al nivel cuatro con personas en cada gate. Los agentes construyen; las personas escriben la intención y la spec, y aprueban el trabajo en puntos con nombre, que son los gates. El nivel cinco queda en observación, porque una empresa necesita que una persona responda por cada cambio que llega a producción.
+
+Ahora, la conexión con tu trabajo. Esto es una propuesta mía, no sale del curso. La forma de trabajar con el Digital Worker se parece mucho al nivel cuatro. Vos o el cliente aportan la intención y toman las decisiones; el Digital Worker analiza, propone y genera. Y lo que queda para el cliente no es el pipeline, sino el SPEC.
+
+Los gates ya están en la metodología. Cuando alguien aprueba la topología en la fase de arquitectura, cuando se confirma qué pasa ante un error en la especificación, cuando se revisa el flowSpec contra el SPEC: todos son puntos con nombre donde una persona decide. Y el chequeo de preparación, con el comando review spec for build, funciona como un gate de revisión antes de construir.
+
+Una idea más. El cuello de botella del nivel tres se evita revisando el SPEC, que es corto y legible, en lugar de leer todo lo que se generó.
+
+Para una charla con un cliente, podés empezar preguntando en qué nivel está su equipo hoy y qué parte del trabajo sigue haciendo una persona línea por línea. Si están en nivel uno o dos, el primer paso no es una herramienta nueva: es definir quién escribe la intención y quién aprueba qué.
+
+Y la pregunta para llevar a la próxima conversación con un equipo es esta: ¿quién responde hoy por lo que llega a producción, y en qué punto concreto del proceso esa persona aprueba algo?
+
+Eso fue todo por hoy. Nos vemos en la próxima lección.
