@@ -1,1 +1,1 @@
-{"resumen": "En la fase 6, pedile al DW que cruce el flowSpec con la intención y el SPEC en las dos direcciones (lo pedido que falta y lo construido que nadie pidió) y corregí el SPEC, no el pipeline.", "titulares": [{"titulo": "Revisar el flowSpec buscando la brecha de intención", "url": ""}]}
+{"resumen": "Antes de pedir el chequeo de preparación, hacé que la dimensión Operación del SPEC diga por cada falla qué se loguea, quién se entera y qué hace solo el sistema.", "titulares": [{"titulo": "Operación: que el SPEC diga qué se loguea y quién se entera", "url": ""}]}
