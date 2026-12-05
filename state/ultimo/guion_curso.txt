@@ -1,27 +1,25 @@
-Martín, esta es la clase del día del curso. Hoy toca la lección cuatro de nueve del curso sobre cómo diseñan su trabajo con inteligencia artificial los desarrolladores y arquitectos: "Cómo trabaja hoy un equipo ágil y qué se rompe".
+Martín, esta es la clase del día del curso. Hoy toca la lección cinco de nueve del curso de Mehmet Ozkaya sobre cómo diseñan su trabajo con inteligencia artificial desarrolladores y arquitectos. La lección se llama tiny teams: equipos de cuatro o cinco personas.
 
-Arranquemos por el punto de partida. Un equipo Scrum típico tiene un product owner, un Scrum Master y developers. Alrededor aparecen los especialistas: analista, QA, DevOps. Y un arquitecto que se suma cuando hay que decidir diseño. Se trabaja en sprints de dos semanas, con planning, daily, review y retro.
+Ayer vimos que, con agentes, construir el código lleva horas, pero los traspasos entre roles se vuelven la mayor demora. Hoy la pregunta es qué equipo armar para que haya menos traspasos.
 
-La primera idea de la lección es que todo ese proceso se diseñó para una época en la que construir el código era lo que más tiempo llevaba. Y como construir era lo largo, el trabajo se organizó pasando de un rol a otro con documentos, tickets y aprobaciones. A cada traspaso de esos la lección lo llama handoff.
+La primera idea es qué es un tiny team. Es un equipo de software chico, de cuatro o cinco personas, y a veces de dos o tres. Cada persona cubre varios trabajos, y al lado de cada una hay un agente. Según el curso, Gartner dice que en este 2026 el quince por ciento de las organizaciones ya usa equipos así a escala, y predice sesenta por ciento para 2029. Ojo: son cifras que el curso atribuye a Gartner y las notas no traen la fuente, así que tomalas como referencia, no como dato confirmado.
 
-La segunda idea es qué pasa cuando entran los agentes. El bloque de construcción se achica a horas. Pero la planificación, la revisión y el release siguen al ritmo humano. Entonces un sprint de dos semanas ya no encaja con el trabajo real.
+La segunda idea es por qué funciona. Se divide distinto el trabajo. Los agentes hacen lo rutinario: código, tests, borradores de documentos, tickets. Las personas hacen lo que requiere criterio: qué construir y por qué, el diseño, y aprobar el resultado. Y esto es así porque solo las personas tienen el contexto de negocio y la responsabilidad. Pensalo con un ejemplo: el agente puede escribir el mapeo de campos de una integración, pero decidir qué pasa cuando un pedido llega sin cliente es una decisión de negocio, y esa le toca a una persona.
 
-Y acá viene la idea más fuerte de la clase: el handoff se vuelve la mayor demora. Pensalo con un ejemplo. Antes, que un ticket esperara un día hasta que lo tomara QA era poca cosa al lado de semanas de código. Ahora, si construir lleva unas horas, ese día de espera es más largo que el trabajo mismo. El problema ya no está en construir, está en los pasajes entre personas.
+La tercera idea es la cuenta de Fred Brooks. Cada par de personas es un canal de comunicación. Con cinco personas hay diez canales. Con nueve, hay treinta y seis. Cada canal es una posibilidad de malentendido y de espera. Por eso achicar el equipo reduce coordinación, y eso conecta directo con la lección anterior sobre los handoffs.
 
-La tercera idea es que la pregunta de fondo cambia. No es qué herramienta comprar, sino qué equipo armar. Quién decide, quién verifica y cuántas personas hacen falta. Y hay una advertencia simple: más gente significa más handoffs.
+La cuarta idea es que un tiny team no flota solo: se apoya en un equipo de plataforma. Ese equipo ofrece pipelines estándar ya automatizados, herramientas de inteligencia artificial en autoservicio y reglas compartidas para los agentes. Sin esa base, cada equipo chico tendría que armar todo por su cuenta.
 
-Para quedarnos con lo esencial: el Scrum clásico se pensó cuando construir era lo más lento; con agentes construir lleva horas pero planificar, revisar y liberar siguen a ritmo humano; el handoff pasa a ser la mayor demora; y la pregunta es qué equipo armar.
+Y la quinta idea es una advertencia. Esto no es un recorte de costos. Gartner lo describe como una reestructuración y espera más demanda de ingenieros, no menos. Además avisa que cortar los roles junior debilita la cantera: sin juniors hoy, no hay seniors mañana.
 
-Ahora, la conexión con tu trabajo. Aclaro que esta parte es una propuesta mía, no sale de las notas del curso.
+Ahora la conexión con tu trabajo. Esto es una propuesta mía, no sale del curso. El Digital Worker encaja como la mitad agente de esa dupla: él analiza, propone y genera, y la persona aporta la intención y decide. Es la misma división que plantea la lección.
 
-En la metodología del Digital Worker, una misma conversación recorre fases que en un equipo clásico serían traspasos entre personas. El Digital Worker actúa como analista de negocio en la primera fase, como analista técnico en la segunda y como revisor en el chequeo de preparación. En vez de documentos y tickets que van de mano en mano, hay un SPEC que se va afinando, y la persona sigue dentro del circuito.
+En un tiny team de un cliente, una misma persona puede hacer de analista, de arquitecta y de revisora. Los gates de la metodología le marcan cuándo cambia de sombrero: qué se acepta como confirmado en la fase de mecánica de integración, aprobar la topología en la fase de arquitectura, decidir el comportamiento ante errores en la especificación, y el chequeo de preparación con review spec for build. Son decisiones que no se delegan.
 
-Además, las decisiones humanas se concentran en gates claros. La persona decide qué se acepta como confirmado en la mecánica de integración, aprueba la topología, define el comportamiento ante errores y mira el resultado del chequeo de preparación. Eso responde a la pregunta de la lección: quién decide y quién verifica.
+También el SPEC pesa más cuando el equipo es chico, porque es la fuente de verdad y evita depender de la memoria de una sola persona. Y la fase de conocimiento reutilizable se parece al equipo de plataforma: decisiones y patrones que el resto puede reusar, con la regla de que la persona decide qué entra a la memoria, para no promover un detalle de un caso como si fuera un principio.
 
-Y hay otro punto. Si el analista, el dev y QA de un cliente trabajan sobre el mismo SPEC, el traspaso deja de ser un documento que cada uno interpreta a su manera. Recordá la prueba de la metodología: si le das el SPEC a un colega, ¿construye el mismo comportamiento?
+En una conversación con un cliente, podés preguntar quién cubre hoy cada rol en una integración y quién aprueba qué. Si una sola persona decide todo, los gates ayudan a que esas decisiones queden explícitas.
 
-Para una conversación con un cliente, una buena jugada es pedirle que cuente el recorrido de una integración desde que alguien la pide hasta que sale a producción. Cuántas veces pasa de una persona a otra y cuánto espera en cada pasaje. Con ese mapa, se ve qué gates conviene que ocupe una persona concreta del equipo, y dónde el Digital Worker puede ahorrar traspasos sin sacar a nadie de las decisiones.
+Para cerrar, la pregunta para pensar. Si el equipo de este cliente tuviera que trabajar con cuatro o cinco personas y un agente por persona, ¿qué decisiones no delegaría nunca al agente, y qué base compartida, entre pipelines, reglas y herramientas, le haría falta para que funcione?
 
-Cierro con la pregunta para pensar. En una integración típica de este equipo, ¿cuántas veces pasa el trabajo de una persona a otra entre el pedido y el release, y cuánto tiempo espera en cada traspaso comparado con lo que lleva construirla?
-
-Hasta la próxima clase.
+Eso es todo por hoy. Buen sábado.
