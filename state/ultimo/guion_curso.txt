@@ -1,25 +1,27 @@
-Martín, esta es la clase del día del curso. Hoy toca la lección cinco de nueve del curso de Mehmet Ozkaya sobre cómo diseñan su trabajo con inteligencia artificial desarrolladores y arquitectos. La lección se llama tiny teams: equipos de cuatro o cinco personas.
+Martín, esta es la clase del día del curso. Hoy toca la lección seis de nueve, que se llama Los roles nuevos. Venimos de la lección de los tiny teams, los equipos de cuatro o cinco personas con un agente al lado de cada una. Hoy la pregunta es: dentro de esos equipos, quién hace qué.
 
-Ayer vimos que, con agentes, construir el código lleva horas, pero los traspasos entre roles se vuelven la mayor demora. Hoy la pregunta es qué equipo armar para que haya menos traspasos.
+La lección presenta cuatro roles, y después un mapa de dueños.
 
-La primera idea es qué es un tiny team. Es un equipo de software chico, de cuatro o cinco personas, y a veces de dos o tres. Cada persona cubre varios trabajos, y al lado de cada una hay un agente. Según el curso, Gartner dice que en este 2026 el quince por ciento de las organizaciones ya usa equipos así a escala, y predice sesenta por ciento para 2029. Ojo: son cifras que el curso atribuye a Gartner y las notas no traen la fuente, así que tomalas como referencia, no como dato confirmado.
+El primero es el ingeniero nativo de IA. Lo que lo define es que antes de que se escriba una línea de código, aprueba el plan del cambio: qué archivos se tocan, en qué orden y con qué tests. Si el plan está mal, lo corrige ahí, que es barato. Después dirige varias sesiones de agentes en paralelo y es dueño del resultado. Su habilidad principal ya no es tipear rápido, sino planificar bien y juzgar lo que vuelve.
 
-La segunda idea es por qué funciona. Se divide distinto el trabajo. Los agentes hacen lo rutinario: código, tests, borradores de documentos, tickets. Las personas hacen lo que requiere criterio: qué construir y por qué, el diseño, y aprobar el resultado. Y esto es así porque solo las personas tienen el contexto de negocio y la responsabilidad. Pensalo con un ejemplo: el agente puede escribir el mapeo de campos de una integración, pero decidir qué pasa cuando un pedido llega sin cliente es una decisión de negocio, y esa le toca a una persona.
+El segundo es el diseñador de experiencia de usuario y de experiencia de agentes. La experiencia de agentes, o AX, es la que tienen los agentes cuando usan un producto o una plataforma. El término se atribuye a Mathias Biilmann. El ejemplo del curso: el asistente de un cliente busca y compra en una tienda. Entonces la tienda necesita APIs y documentación que un agente pueda leer, no solo pantallas lindas para personas. Lo mismo vale para los agentes de código internos de la empresa.
 
-La tercera idea es la cuenta de Fred Brooks. Cada par de personas es un canal de comunicación. Con cinco personas hay diez canales. Con nueve, hay treinta y seis. Cada canal es una posibilidad de malentendido y de espera. Por eso achicar el equipo reduce coordinación, y eso conecta directo con la lección anterior sobre los handoffs.
+El tercero es el equipo de plataforma. Entrega entornos y pipelines listos, y es dueño del harness y de los permisos de los agentes. Harness es una palabra clave: es todo lo que rodea a los agentes y hace seguro su trabajo. Reglas compartidas, chequeos y límites de lo que pueden tocar. Los permisos son configuraciones que un ingeniero solo no puede desactivar, sandboxes y la lista de herramientas permitidas.
 
-La cuarta idea es que un tiny team no flota solo: se apoya en un equipo de plataforma. Ese equipo ofrece pipelines estándar ya automatizados, herramientas de inteligencia artificial en autoservicio y reglas compartidas para los agentes. Sin esa base, cada equipo chico tendría que armar todo por su cuenta.
+El cuarto es el tech lead, que suma trabajo en el harness. Escribe la política de revisión del equipo: qué tiene que chequear cada revisión, por ejemplo bugs, seguridad y coincidencia con la spec. Esa política la usan por igual personas y agentes revisores. Y hay una idea muy práctica: cuando vuelve el mismo error, el tech lead no corrige la salida otra vez, sino que cambia las reglas y los chequeos. Birgitta Böckeler lo llama steering loop. Otro autor lo llama estar on the loop; en las notas la transcripción dice que es Keith Morris, pero ese nombre está marcado para verificar, así que no lo tomes como firme.
 
-Y la quinta idea es una advertencia. Esto no es un recorte de costos. Gartner lo describe como una reestructuración y espera más demanda de ingenieros, no menos. Además avisa que cortar los roles junior debilita la cantera: sin juniors hoy, no hay seniors mañana.
+Y el cierre de la lección es el mapa de dueños. La intención y la spec son del PO; las escriben el analista con un agente y QA con los criterios de aceptación. El plan es del ingeniero nativo de IA, y el tech lead lo aprueba si el riesgo es alto. El harness es del tech lead. El release es del release manager. La frase para llevarse: escribir no es lo mismo que ser dueño, y cada artefacto tiene exactamente un dueño.
 
-Ahora la conexión con tu trabajo. Esto es una propuesta mía, no sale del curso. El Digital Worker encaja como la mitad agente de esa dupla: él analiza, propone y genera, y la persona aporta la intención y decide. Es la misma división que plantea la lección.
+Ahora, la conexión con el Digital Worker. Esto es una propuesta mía, no sale del curso.
 
-En un tiny team de un cliente, una misma persona puede hacer de analista, de arquitecta y de revisora. Los gates de la metodología le marcan cuándo cambia de sombrero: qué se acepta como confirmado en la fase de mecánica de integración, aprobar la topología en la fase de arquitectura, decidir el comportamiento ante errores en la especificación, y el chequeo de preparación con review spec for build. Son decisiones que no se delegan.
+Primero, el plan del ingeniero se parece a la fase de arquitectura: aprobar la topología antes de seguir. En los dos casos hay un gate humano antes de generar nada.
 
-También el SPEC pesa más cuando el equipo es chico, porque es la fuente de verdad y evita depender de la memoria de una sola persona. Y la fase de conocimiento reutilizable se parece al equipo de plataforma: decisiones y patrones que el resto puede reusar, con la regla de que la persona decide qué entra a la memoria, para no promover un detalle de un caso como si fuera un principio.
+Segundo, la política de revisión se parece al chequeo de preparación, con sus resultados PASS, FAIL o NEEDS CONFIRMATION. Y la regla de la fase de generación, que dice que si algo diverge se corrige el SPEC y se regenera en vez de parchear el pipeline, es exactamente lo de cambiar las reglas y no la salida.
 
-En una conversación con un cliente, podés preguntar quién cubre hoy cada rol en una integración y quién aprueba qué. Si una sola persona decide todo, los gates ayudan a que esas decisiones queden explícitas.
+Tercero, el comando de cosechar conocimiento es donde un aprendizaje se vuelve regla para las próximas integraciones. Con la salvedad de la metodología: la persona decide qué entra a la memoria.
 
-Para cerrar, la pregunta para pensar. Si el equipo de este cliente tuviera que trabajar con cuatro o cinco personas y un agente por persona, ¿qué decisiones no delegaría nunca al agente, y qué base compartida, entre pipelines, reglas y herramientas, le haría falta para que funcione?
+Y cuarto, un SPEC con sistemas, datos y errores bien especificados es también documentación que un agente puede leer, que es el espíritu de AX.
 
-Eso es todo por hoy. Buen sábado.
+Para usar con un cliente: dibujá con ellos el mapa de dueños de una integración. Intención, SPEC, topología, comportamiento ante errores y release. Y fijate dónde hay dos dueños, o ninguno. Suele ser ahí donde se rompe el trabajo.
+
+Te dejo la pregunta para pensar. En una integración de este cliente, ¿quién es hoy el dueño de la intención, del plan y de las reglas que revisan el resultado, y qué pasaría la próxima vez que se repita el mismo error?
