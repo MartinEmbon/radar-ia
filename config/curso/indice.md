@@ -15,3 +15,5 @@ final de esta lista, con el formato `- [Título](config/curso/archivo.md#ancla)`
 - [Cómo cambian analista, PO y QA](config/curso/sdlc-ia-equipos.md#l7-analista-po-qa)
 - [Cómo cambian dev, arquitecto, DevOps y manager](config/curso/sdlc-ia-equipos.md#l8-dev-arq-ops)
 - [Diseñar el tiny team de eShop](config/curso/sdlc-ia-equipos.md#l9-diseno-eshop)
+- [Gobernanza y métricas para todo el departamento](config/curso/liderar-transformacion.md#l10-gobernanza-metricas)
+- [Modelo de madurez y hoja de ruta de adopción](config/curso/liderar-transformacion.md#l11-madurez-hoja-de-ruta)
