@@ -11,6 +11,10 @@ on:
         type: choice
         options: [practica, dw, curso, radar, nexosalud]
         default: practica
+      fecha:
+        description: "Fecha AAAA-MM-DD (vacío = el último radar)"
+        type: string
+        required: false
 
 jobs:
   reenviar:
@@ -23,6 +27,21 @@ jobs:
       ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Textos de otra fecha
+        if: ${{ inputs.fecha != '' }}
+        env:
+          FECHA: ${{ inputs.fecha }}
+        run: |
+          for h in $(git log --format=%H -- state/ultimo/fecha.txt); do
+            if [ "$(git show "$h:state/ultimo/fecha.txt" | tr -d '[:space:]')" = "$FECHA" ]; then
+              git checkout "$h" -- state/ultimo
+              echo "Textos del $FECHA tomados de $h"
+              exit 0
+            fi
+          done
+          echo "No encontré textos guardados del $FECHA"; exit 1
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
