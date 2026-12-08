@@ -1,1 +1,1 @@
-{"resumen": "Con agentes, el analista escribe intenciones cortas y verificables, el PO firma los gates de intención y de spec, y QA pasa a ser dueño de sensores y evals.", "titulares": [{"titulo": "Lección 7: Cómo cambian analista, PO y QA", "url": ""}]}
+{"resumen": "Con agentes escribiendo código, el developer verifica, el arquitecto diseña guardrails, DevOps deja actuar a los agentes hasta el gate de producción y el manager mide resultados de entrega.", "titulares": [{"titulo": "Lección 8: Cómo cambian dev, arquitecto, DevOps y manager", "url": ""}]}
