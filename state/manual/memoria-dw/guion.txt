@@ -1,0 +1,31 @@
+Martín, este es un audio especial sobre memoria: cómo se escribe una buena memoria para un agente, según dos lecciones del curso de microservicios con Claude Code, y cómo se aplica al Digital Worker. Sobre todo, para responder una pregunta que te van a hacer: ¿puedo cargar en la memoria un flowspec entero de cómo tratar errores?
+
+Empecemos por el curso. La primera lección es sobre el archivo CLAUDE.md, la memoria que escribe el equipo. La idea de fondo es que ese archivo se carga antes del primer prompt, en cada sesión. No es gratis, porque ocupa contexto siempre. La recomendación oficial que cita el curso es mantenerlo por debajo de unas doscientas líneas. Y lo interesante no es solo el costo: un archivo largo hace que el agente siga las reglas con menos consistencia, porque las líneas importantes se pierden en el ruido.
+
+Entonces, ¿qué queda y qué se saca? Queda lo que el agente no puede deducir solo: los comandos, las decisiones de arquitectura, las convenciones y los flujos de trabajo. Y se saca lo que el código ya dice: árboles de carpetas, listas de proyectos, versiones de paquetes, explicaciones generales de un framework.
+
+Para revisar cada línea, el curso propone tres preguntas. Una: ¿el agente puede leer esto del código? Si puede, sobra. Dos: si lo saco, ¿va a causar un error? Si no, sobra. Y tres: ¿es lo bastante específico como para verificarlo? "Seguir las convenciones del proyecto" no sirve. "Cada API llama a tal configuración en su archivo de arranque" sí.
+
+La segunda lección agrega tres ideas más. La primera: Claude Code tiene dos memorias. Una la escribe el equipo, se versiona y la comparte todo el mundo. La otra la escribe el propio agente con lo que aprende, y queda solo en tu máquina. La segunda idea: no todas las reglas tienen que cargarse siempre. Con reglas por tema y con alcance, una regla de C sharp, por ejemplo, solo aparece cuando el agente abre un archivo de C sharp. Así no se paga ese contexto en cada sesión. Y la tercera idea, quizás la más importante: la memoria es contexto, no obligación. El agente la lee y normalmente la sigue, pero una regla que tiene que cumplirse siempre va en un control automático, no en la memoria. Y una frase que vale la pena recordar: si una instrucción tiene que sobrevivir, va en un archivo y no en un mensaje. Lo que dijiste en el chat se resume y se pierde; lo que está en un archivo vuelve en cada sesión.
+
+Ahora, el Digital Worker. Le preguntaste a Claude Code, sobre el repo del Worker, si conviene cargar un flowspec entero de manejo de errores en la memoria. La respuesta corta fue que no, y por cinco razones que encajan perfecto con el curso.
+
+Primero, la memoria del realm se agrega al prompt de cada agente que la recibe, en cada mensaje. Un flowspec grande se paga en cada turno y diluye las demás convenciones. Es el mismo problema del archivo de cuatrocientas líneas.
+
+Segundo, el Worker lee cada frase como una instrucción. Un flowspec real trae detalles de ese caso: nombres, cuentas, valores puntuales. Y el agente los puede copiar tal cual en otra integración. Es la contaminación que veníamos cuidando en la curaduría: un detalle de un cliente que se vuelve regla.
+
+Tercero, el agente avisa cada vez que usa la memoria, con un "según la memoria de este realm". Con un flowspec entero, eso se vuelve ruido.
+
+Cuarto, puede llegarle a quien no corresponde. La memoria se divide en secciones: spec, pipeline y general. Si un flowspec queda en general, le llega también al agente que entrevista para la especificación, que no tiene nada que hacer con eso. Es el equivalente a las reglas con alcance del curso.
+
+Y quinto, el lugar correcto ya existe: los building blocks. La familia de manejo de errores tiene ejemplos validados, con cuándo usarlos, cuándo no, entrada, salida y criterios. Un flowspec suelto en la memoria no tiene nada de eso y nadie lo valida.
+
+Entonces, ¿dónde va el patrón de errores del cliente? Como building block propio del cliente, probado primero en un proyecto de prueba y después publicado para todo el realm. Y en la memoria queda solo el puntero: en qué situación de negocio se usa ese block, su nombre exacto, y dos o tres preguntas que el agente tiene que hacer antes de usarlo cuando el pedido no lo dice. Las preguntas van en la memoria y no en el block, porque el diseño decide antes de abrir cualquier block.
+
+Fijate que esto es exactamente lo que dice el curso en otras palabras. La memoria tiene lo que el agente no puede deducir: cuándo usar qué, y qué preguntar. Lo que ya existe en otro lado, el block, no se copia: se referencia. Y lo obligatorio no se confía a la memoria: se valida.
+
+Para cerrar, las recomendaciones para una buena memoria del Worker, en corto. Separar por secciones, para que cada agente reciba lo suyo. Una prueba para cada frase: ¿esto cambia lo que el agente escribe? Si no, se saca. Nada de claves de Jira, fechas ni notas para colegas. Escribir reglas generales del cliente, no un caso puntual. Guardar convenciones y las decisiones que hay que preguntar, con dos o tres preguntas como máximo por tema. No intentar pisar las instrucciones base, porque ante un conflicto el agente ignora la memoria. Editarla desde el archivo versionado, no directo en la plataforma. Y probarla en una conversación de prueba, viendo que el agente la cite donde corresponde y que abra el block correcto.
+
+Y la respuesta para quien pregunte, en una línea: no pongas el flowspec entero en la memoria; el patrón va en un building block, y en la memoria queda solo cuándo usarlo y qué preguntar antes.
+
+Te dejo la pregunta para pensar: de lo que hoy le explicás a mano al Worker en cada proyecto, ¿qué es una convención que debería estar en la memoria, y qué es un patrón que debería ser un building block?
