@@ -1,1 +1,10 @@
-{"resumen": "Domingo flojo: Morgan Stanley muestra agentes en producción con revisión humana, y Anthropic lista siete proyectos de seguridad con agentes con identidad propia.", "titulares": [{"titulo": "Morgan Stanley: agentes que investigan diferencias contables y reconciliaciones, con revisión humana", "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"}, {"titulo": "Siete proyectos de seguridad con agentes adentro", "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"}]}
+{
+  "resumen": "Salen Opus 5.6 y Sonnet 5.6 con el razonamiento siempre activo, Claude Code suma un proxy que no entrega credenciales al agente y EY advierte que falta rediseñar el trabajo.",
+  "titulares": [
+    {"titulo": "Claude Code self-hosted: proxy para que el agente no vea las credenciales", "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code"},
+    {"titulo": "Opus 5.6 y Sonnet 5.6: revisá tus integraciones antes de migrar", "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"},
+    {"titulo": "EY: la IA está en todos lados, pero el trabajo sigue igual", "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"},
+    {"titulo": "Google despliega el agente Gemini con identidad por agente y conectores MCP", "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"},
+    {"titulo": "Los títulos de chats de Gemini se podían escuchar sin iniciar sesión", "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"}
+  ]
+}
