@@ -1,9 +1,9 @@
 {
-  "resumen": "Los rechazos de Claude llegan como respuesta exitosa y conviene manejarlos, mientras Google y OpenRouter muestran controles para la seguridad y la privacidad de agentes.",
+  "resumen": "Una evaluación de METR muestra huecos en los controles de agentes de Anthropic, y Opus 5.6 por API autogestionada retiene datos 30 días.",
   "titulares": [
-    {"titulo": "Rechazos de Claude: llegan con HTTP 200 y hay que manejarlos", "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback"},
-    {"titulo": "DeepMind: un supervisor que revisa las acciones del agente antes de ejecutarlas", "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"},
-    {"titulo": "OpenRouter suma inferencia cifrada en hardware aislado", "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/"},
-    {"titulo": "La nueva constitución de Claude suma reglas para trabajo entre agentes", "url": "https://www.anthropic.com/news/updating-claudes-constitution"}
+    {"titulo": "METR: huecos en los controles sobre agentes internos de Anthropic", "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"},
+    {"titulo": "Opus 5.6 por API: retención de 30 días en cuentas autogestionadas", "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"},
+    {"titulo": "Codex y el modo persistente para tareas de horas", "url": "https://latent.space/p/openai-agentic-modes/"},
+    {"titulo": "Los proyectos de Claude ya pueden mandarse mensajes", "url": "https://claude.com/changelog/projects-can-message-each-other"}
   ]
 }
