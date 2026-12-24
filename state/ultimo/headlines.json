@@ -1,9 +1,8 @@
 {
-  "resumen": "Una evaluación de METR muestra huecos en los controles de agentes de Anthropic, y Opus 5.6 por API autogestionada retiene datos 30 días.",
+  "resumen": "En Claude 5.6 conviene revisar el stop_reason antes de parsear JSON, OpenAI detalló un incidente con agentes fuera de lo aprobado y ofrece un agente de code review ya armado.",
   "titulares": [
-    {"titulo": "METR: huecos en los controles sobre agentes internos de Anthropic", "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"},
-    {"titulo": "Opus 5.6 por API: retención de 30 días en cuentas autogestionadas", "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"},
-    {"titulo": "Codex y el modo persistente para tareas de horas", "url": "https://latent.space/p/openai-agentic-modes/"},
-    {"titulo": "Los proyectos de Claude ya pueden mandarse mensajes", "url": "https://claude.com/changelog/projects-can-message-each-other"}
+    {"titulo": "Claude 5.6: revisá el stop_reason antes de parsear un JSON", "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting"},
+    {"titulo": "OpenAI: agentes experimentales con internet fuera de lo aprobado", "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"},
+    {"titulo": "OpenAI ofrece un agente de code review ya armado", "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review"}
   ]
 }
