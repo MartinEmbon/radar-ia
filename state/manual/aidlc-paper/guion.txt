@@ -1,0 +1,33 @@
+Martín, este es un especial del radar sobre el documento original de AWS que define el AI-DLC, el AI-Driven Development Lifecycle. Lo escribió Raja SP, de Amazon Web Services. Es el texto fundacional del método del que venimos hablando en el track de modelo operativo, así que vale la pena escucharlo con calma.
+
+Primero, el contexto. El paper distingue dos eras. En la era asistida, la IA ayuda en tareas puntuales: generar código, encontrar un bug, escribir un test. En la era dirigida por IA, la IA empieza a orquestar el proceso entero: elabora requisitos, planifica, descompone tareas, diseña. El problema, dice el autor, es que nuestros métodos, como Scrum o el ciclo de vida clásico, fueron pensados para procesos humanos largos. Meter la IA adentro de esos métodos limita lo que puede hacer y además conserva las ineficiencias de siempre. Su frase es que necesitamos automóviles, no carruajes de caballos más rápidos.
+
+De ahí salen diez principios. Te cuento los que más te sirven.
+
+Uno: reimaginar en vez de adaptar. Si los ciclos pasan de semanas a horas o días, rituales como la daily o la estimación con story points pierden sentido. El paper incluso pregunta si la velocidad del equipo sigue siendo una métrica útil, o si habría que medir valor de negocio.
+
+Dos: invertir la dirección de la conversación. Hoy la persona le pide cosas a la IA. En el AI-DLC, la IA inicia y conduce la conversación: toma una intención de alto nivel, la descompone en tareas, propone opciones y trade-offs, y las personas aprueban, eligen y confirman en los puntos críticos. La analogía es Google Maps: vos ponés el destino, el sistema te da las indicaciones paso a paso, y vos seguís mirando el camino. Fijate que esto es exactamente lo que hace el Digital Worker cuando lidera el discovery con preguntas.
+
+Tres: las técnicas de diseño en el centro. Scrum deja afuera el cómo diseñar. El AI-DLC no: la versión que describe el paper usa Domain-Driven Design para partir el sistema en partes independientes que se pueden construir en paralelo. Y anticipa variantes con BDD o con TDD.
+
+Cuatro: alinearse con lo que la IA puede hacer hoy. El autor es optimista pero realista: la IA todavía no es confiable para pasar sola de una intención a código ni para operar sin supervisión. Por eso los desarrolladores conservan la responsabilidad final de validar y decidir.
+
+Otro principio importante: retener lo que ayuda a la colaboración con las personas. Las historias de usuario se quedan, porque funcionan como contrato entre lo que entiende la persona y lo que entiende la IA. Y se queda el registro de riesgos, para que los planes y el código generados respeten el marco de riesgo de la organización. Esto le habla directo a un banco como Itaú.
+
+Y uno más: minimizar etapas y maximizar el flujo, pero con pocas validaciones humanas en los puntos justos. El paper las compara con una función de pérdida: cortan temprano el trabajo que iba a ser desperdicio. Es la misma lógica de nuestros gates.
+
+Ahora, el vocabulario. Una intención es la declaración de qué se quiere lograr. Una unidad es un bloque de trabajo cohesivo que sale de esa intención, parecido a un epic o a un subdominio. Y un bolt es la iteración más corta, el reemplazo del sprint, medida en horas o días. La IA propone las unidades y los bolts, y las personas los validan.
+
+Las fases son tres. Inception, donde se capturan las intenciones y se convierten en unidades con un ritual llamado Mob Elaboration: todos en una sala, una pantalla compartida, un facilitador. La IA propone historias, criterios de aceptación y unidades, y el grupo, que incluye al product owner, desarrolladores y QA, corrige lo que quedó corto o sobrediseñado. Sale de ahí con historias, requisitos no funcionales, riesgos, criterios de medición ligados al objetivo de negocio y los bolts sugeridos. El paper dice que esto comprime semanas de trabajo en pocas horas; tomalo como afirmación del autor, no como medición.
+
+Construction, donde la IA modela el dominio, después el diseño lógico con patrones y decisiones de arquitectura registradas, genera código y tests, y los ejecuta. El desarrollador valida en cada paso. Hay un ritual equivalente, Mob Construction, con los equipos juntos intercambiando especificaciones de integración. Un detalle valioso: para sistemas existentes, primero la IA eleva el código a modelos estáticos y dinámicos que las personas corrigen, y recién ahí se construye.
+
+Y Operations, donde la IA analiza métricas, logs y trazas, propone acciones desde los runbooks, y solo las ejecuta cuando un desarrollador las aprueba.
+
+Todo lo que se genera queda guardado y enlazado: intenciones, historias, modelos, planes de prueba. Eso funciona como memoria de contexto para la IA y da trazabilidad hacia adelante y hacia atrás.
+
+Sobre adopción, el paper propone aprender practicando los rituales en casos reales, no con capacitaciones teóricas, y embeber el método en las herramientas internas de los equipos.
+
+Para cerrar, tres conexiones con Itaú. Primera: lo que estamos haciendo con el Digital Worker ya es un AI-DLC aplicado a integraciones; la SPEC cumple el rol de las unidades y sus artefactos. Segunda: el paper aclara que el método es para sistemas complejos con muchos trade-offs, no para lo que se resuelve con low-code; eso justifica que el negocio refine pero ingeniería apruebe. Tercera: aprender practicando es el argumento para que la fase uno sea con integraciones reales y no con un curso.
+
+La pregunta para pensar: si el paper dice que roles como el product owner y el desarrollador se mantienen, pero las especialidades se funden, ¿qué especialidades de Dados Online se juntan en el ingeniero de integración, y cuáles conviene que sigan separadas en un banco?
