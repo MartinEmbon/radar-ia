@@ -8,6 +8,12 @@ Notas para el track "Modelo operativo" del radar. Las arma Martín (con Claude) 
 - AWS, AI-Driven Development Lifecycle (AI-DLC), de Raja SP:
   https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/ y la versión para servicios
   financieros: https://aws.amazon.com/blogs/industries/ai-driven-development-lifecycle-for-financial-services/
+- Derick Chen, blog Build with DC: "AI-Driven Development Lifecycle: A Methodology for Balanced
+  Human-AI Collaboration" (7 oct. 2025):
+  https://buildwithdc.co/posts/ai-driven-development-lifecycle-a-methodology-for-balanced-human-ai-collaboration/
+  y "How AI-DLC Implements Spec-Driven Development: From Technique to Complete Methodology"
+  (12 nov. 2025):
+  https://buildwithdc.co/posts/how-ai-dlc-implements-spec-driven-development-from-technique-to-complete-methodology/
 - Marty Cagan, *Transformed: Moving to the Product Operating Model* (Wiley, 2024). Resumen de su
   charla: https://www.mindtheproduct.com/transformed-moving-to-the-product-model-by-marty-cagan/
 - ADKAR (Prosci) y el modelo de cambio de John Kotter, para la lección de cambio.
@@ -223,6 +229,56 @@ desarrollador pasa de escribir código a gestionar y validar lo que genera la IA
 **Paralelo con el Digital Worker.** Mob Elaboration se parece al discovery que lidera el Digital
 Worker con negocio e ingeniería en la misma sesión; la SPEC aprobada cumple el papel del contexto
 validado de Inception. Es vocabulario reconocido para hablar con Jey y con Itaú.
+
+<a id="m8b-ai-dlc-sdd"></a>
+## Lección 8b. AI-DLC y spec-driven development: de técnica a metodología
+
+Fuente: los dos artículos de Derick Chen (Build with DC, octubre y noviembre de 2025).
+
+**Entre dos extremos.** Chen ubica AI-DLC entre el desarrollo "AI-Managed" (vibe coding: la IA
+maneja todo y se pierde el control estratégico) y el "AI-Assisted" (la IA ayuda pero hay que
+supervisarla en cada tarea rutinaria y no se aprovecha su potencial).
+
+**Las tres fases, en detalle:**
+- **Inception:** (1.1) elaborar la intención como historias de usuario, criterios de aceptación y
+  specs; (1.2) planificar el trabajo en unidades que un solo equipo cohesionado puede construir y
+  operar, con secuencia y estimaciones.
+- **Construction:** (2.1) modelo conceptual con Domain-Driven Design; (2.2) modelo lógico de
+  arquitectura e interfaces; (2.3) generación de código y tests; (2.4) despliegue con
+  infraestructura como código y tests en ambientes que no son producción.
+- **Operation:** (3.1) despliegue a producción con infraestructura como código, monitoreo y
+  rollback asistidos por IA; (3.2) gestión de incidentes con personas supervisando lo crítico.
+
+**El ciclo de cada paso: planificar, ejecutar, validar.** La IA hace preguntas y redacta el plan, y
+las personas lo verifican antes de ejecutar (ahí se corrige el rumbo temprano). La IA ejecuta lo
+rutinario y las personas deciden los trade-offs y juzgan la calidad. La validación es continua para
+que un error chico o un hueco de contexto no crezca.
+
+**Los artefactos son la memoria.** Cada paso deja artefactos que registran las decisiones, se
+guardan en el repositorio y son la entrada del paso siguiente.
+
+**Spec-driven development es una técnica; AI-DLC es una metodología.** En el segundo artículo, Chen
+dice que SDD usa la spec como "super prompt" versionado y referencia para validar
+(spec → diseño → implementación), pero está pensado para un desarrollador y un artefacto central, y
+no resuelve la coordinación del equipo ni la adopción en la organización. AI-DLC aplica los mismos
+principios a escala: Inception crea las specs en colaboración, Construction las usa para diseñar y
+generar, Operation trata la infraestructura como código y el monitoreo como la spec del
+comportamiento en producción. Según Chen, AI-DLC se creó en noviembre de 2024 y SDD lo formalizó
+más tarde el equipo de Kiro de Amazon.
+
+**Equipos y gates.** Chen menciona equipos multifuncionales ("Taxi Teams") que trabajan en
+ceremonias en grupo (mob), con analistas de negocio, líderes técnicos y QA juntos, y gates de
+validación entre fases para evitar retrabajo caro. Las specs evolucionan de forma iterativa; no se
+perfeccionan al principio.
+
+**Cuándo alcanza cada uno (según Chen).** SDD solo: desarrolladores individuales o equipos muy
+chicos, proyectos simples, pruebas de concepto, organizaciones que todavía no están listas para un
+cambio mayor. AI-DLC completo: equipos multifuncionales, proyectos complejos con requisitos que
+cambian, organizaciones que buscan una transformación sistemática.
+
+**Para el caso Itaú.** Es justo el salto que pide Jey: el Digital Worker ya trabaja con la SPEC en
+el centro (la técnica); el modelo operativo es la parte de metodología, con roles, ceremonias en
+grupo y gates que lo llevan de un equipo a toda la comunidad.
 
 <a id="m9-decisiones-raci"></a>
 ## Lección 9. Derechos de decisión y RACI para agentes

@@ -1,6 +1,6 @@
 # Modelo operativo: cola de lecciones
 
-Track de dos semanas para aprender a diseñar un modelo operativo con IA, a partir del caso Itaú
+Track de unas dos semanas (15 lecciones) para aprender a diseñar un modelo operativo con IA, a partir del caso Itaú
 (Engajar Clientes). Cada día "Modelo operativo" toma la **primera lección de esta lista que todavía
 no tenga nota** en `notes/Radar/Modelo/` (se compara por el campo `leccion:` del frontmatter, que es
 la ruta con su ancla). Para sumar lecciones: agregá secciones con ancla en `config/modelo/` y sus
@@ -17,6 +17,7 @@ entradas al final de esta lista, con el formato `- [Título](config/modelo/archi
 
 ## Semana 2: de la teoría al caso
 - [AI-DLC de AWS: el SDLC con IA en el centro](config/modelo/modelo-operativo.md#m8-ai-dlc)
+- [AI-DLC y spec-driven development: de técnica a metodología](config/modelo/modelo-operativo.md#m8b-ai-dlc-sdd)
 - [Derechos de decisión y RACI para agentes](config/modelo/modelo-operativo.md#m9-decisiones-raci)
 - [Definition of ready y prerrequisitos que se vuelven reglas](config/modelo/modelo-operativo.md#m10-definition-of-ready)
 - [Memoria organizacional: quién decide qué se aprende](config/modelo/modelo-operativo.md#m11-memoria)

@@ -48,23 +48,32 @@ jobs:
           echo "DATE=$(date +%F)" >> "$GITHUB_ENV"
           mkdir -p "$NOTES_DIR/Modelo" work
           bash scripts/run_claude.sh prompts/modelo.md
-      - name: Audio y Telegram
+      - name: Guardar nota y guion
         if: ${{ hashFiles('work/headlines_modelo.json') != '' }}
+        run: |
+          git config --global user.name "radar-ia[bot]"
+          git config --global user.email "radar-ia@users.noreply.github.com"
+          # Copia para poder reenviar el audio con "Enviar manual" (carpeta modelo-FECHA)
+          mkdir -p "state/manual/modelo-$DATE"
+          cp work/guion_modelo.txt "state/manual/modelo-$DATE/guion.txt"
+          cp work/headlines_modelo.json "state/manual/modelo-$DATE/headlines.json"
+          git add notes/ state/manual/
+          git diff --cached --quiet || git commit -m "Modelo operativo $DATE"
+          git pull --rebase --autostash && git push
+      - name: Audio
+        if: ${{ hashFiles('work/headlines_modelo.json') != '' }}
+        continue-on-error: true
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python -m radar.tts work/guion_modelo.txt "work/modelo-$DATE.mp3"
+      - name: Telegram (con audio si se generó)
+        if: ${{ hashFiles('work/headlines_modelo.json') != '' }}
+        env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          python -m radar.tts work/guion_modelo.txt "work/modelo-$DATE.mp3"
           python -m radar.telegram --date "$DATE" --name "Modelo operativo" --icon "🧩" \
             --headlines work/headlines_modelo.json \
             --note-url "https://github.com/$GITHUB_REPOSITORY/blob/HEAD/notes/Radar/Modelo/$DATE.md" \
             --audio "work/modelo-$DATE.mp3"
-      - name: Guardar nota
-        run: |
-          git config --global user.name "radar-ia[bot]"
-          git config --global user.email "radar-ia@users.noreply.github.com"
-          git add notes/
-          git diff --cached --quiet || git commit -m "Modelo operativo $DATE"
-          git pull --rebase --autostash && git push
