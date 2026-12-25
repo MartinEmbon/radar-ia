@@ -1,0 +1,31 @@
+Martín, esta es la lección del día de modelo operativo. Arrancamos el track: es la primera de quince lecciones, y la pregunta es la más básica de todas. Qué es un modelo operativo.
+
+La definición corta, la que usa Gartner, es "cómo hacemos las cosas acá". Dicho un poco más largo, es la traducción de la estrategia en trabajo diario. Quién hace qué, con qué herramientas, con qué reglas de decisión y cómo se mide.
+
+Para verlo con un ejemplo. Si una empresa dice "queremos que el negocio pueda pedir integraciones con más autonomía", eso es estrategia. Dice adónde se quiere ir. El modelo operativo es lo que pasa un martes cualquiera: el negocio abre la demanda, se revisa si tiene lo necesario para empezar, una persona con nombre la aprueba o la devuelve, alguien la construye, y después se mira si salió bien. Si no podés contestar esas preguntas, todavía tenés una intención, no un modelo operativo.
+
+Segunda idea. Durante décadas, esto se pensó con tres palabras: personas, procesos y tecnología. Gartner sostiene que con la inteligencia artificial ese marco quedó corto, por tres motivos. Las personas ya no son las únicas que trabajan, porque hay agentes. La palabra proceso no refleja cómo se trabaja de forma dinámica. Y la tecnología ya no es solo la base sobre la que se trabaja, también actúa.
+
+Entonces propone otro marco, con tres pilares: actores, activos y enfoque.
+
+Actores responde a quién. Entran las personas, los partners y los agentes de inteligencia artificial, y también cómo se arman los equipos y dónde están. Acá se piensa en talento, en estructuras, en agentes y en qué se hace adentro o con terceros.
+
+Activos responde a con qué. Son las plataformas y los sistemas, las herramientas, los datos y los modelos, y también el financiamiento. Que la plata esté en esta lista importa: un modelo operativo que nadie financia queda en el papel.
+
+Enfoque responde a cómo. Son las formas de trabajar, los derechos de decisión y el gobierno, y cómo se gestiona el desempeño. Derechos de decisión quiere decir, simplemente, quién puede decir que sí y quién puede decir que no.
+
+Tercera idea: el modelo se diseña de afuera hacia adentro. Primero mirás el entorno, es decir la regulación, la competencia, la tecnología y la economía. Después, las decisiones de la propia empresa: cuánta ambición tiene con la inteligencia artificial, cuánto riesgo está dispuesta a tomar, qué quiere mantener bajo su control y cuánto quiere abrir la tecnología a gente que no es de tecnología. En un banco, el riesgo y la regulación pesan mucho. Por eso no alcanza con copiar el modelo de otra empresa.
+
+Cuarta idea: pasamos de sistemas deterministas a sistemas probabilísticos. Un sistema clásico, ante la misma entrada, da siempre la misma salida. Un agente puede variar según el contexto. Que ayer haya generado algo bien no garantiza lo de hoy. Por eso Gartner pide adaptar la cultura y los comportamientos, con más verificación y más decisiones humanas explícitas.
+
+Ahora vamos a Itaú. Lo que sigue es mi propuesta de lectura.
+
+El borrador que armaste es sobre todo un documento de enfoque. Tiene un ciclo de diez etapas, seis puntos de aprobación humana y fases que se abren cuando se cumplen criterios. También tiene parte de actores: los roles, incluido uno nuevo, el de calidad y contexto, el Digital Worker y vos como equipo que acompaña por un tiempo. Y tiene parte de activos: el catálogo de integraciones, la validación automática de prerrequisitos y la memoria organizacional.
+
+Algo que la lección confirma: en el borrador, el Digital Worker redacta, pregunta, verifica, genera y revisa, pero nunca aprueba. Eso es justamente hacer explícitas las decisiones humanas.
+
+Y hay cosas para revisar. El resumen del borrador no define cómo se va a medir el desempeño, ni habla de financiamiento. El catálogo y la validación automática dependen de Producto, así que conviene decir cómo se trabaja mientras no estén. Y yo sumaría al principio una página de afuera hacia adentro: qué exigencias de regulación y de riesgo condicionan el diseño, y cuánto quiere abrir Itaú la tecnología al negocio. No lo supondría. Lo preguntaría.
+
+El ejercicio, unos veinte minutos. Armá una página con tres columnas: actores, activos y enfoque. Poné cada elemento del borrador en una columna y marcalo como confirmado, supuesto o falta. Después elegí el hueco más grande y escribí una pregunta para Nathalia. Un punto de partida puede ser esta: qué reglas de riesgo o regulación tiene que respetar sí o sí una integración nueva, y quién las aprueba hoy.
+
+Para quedarte con una sola frase: el modelo operativo es la estrategia convertida en trabajo diario, mirada desde quién, con qué y cómo. La próxima lección es sobre los arquetipos de tecnología hacia 2030 y dónde está Itaú. Feliz Navidad.
