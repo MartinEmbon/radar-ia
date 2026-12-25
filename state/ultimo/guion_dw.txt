@@ -1,23 +1,25 @@
 Martín, esto es Digital Worker.
 
-La técnica de hoy es armar un tablero de piezas en el SPEC: quién tiene cada una, en qué estado está, de qué depende y qué entrega a las demás.
+La técnica de hoy es repartir la revisión según el riesgo. Sale de la práctica del día, un texto de Birgitta Böckeler sobre cuánto revisar lo que hace la inteligencia artificial. Propone tres preguntas. Qué tan probable es que se equivoque. Qué pasa si se equivoca. Y si te vas a dar cuenta. Dos aclaraciones: el texto es de septiembre de 2025 y habla de código, no del Digital Worker. La traducción a tu trabajo es mía.
 
-Sale de la Práctica del día, un memo de Thoughtworks sobre un pizarrón accidental. En ese equipo, los agentes que programaban guardaban sus planes en el repositorio e iban marcando el avance. Sin que nadie lo buscara, empezaron a coordinarse: uno veía que un ítem estaba en progreso y lo salteaba, y otro esperaba a que una parte estuviera terminada para integrarla. Es la experiencia de una semana, no un resultado medido.
+La idea es simple. No revises el SPEC ni el flowSpec con la misma intensidad de punta a punta. Si mirás todo igual, gastás atención en el texto de un aviso y se te puede pasar una factura en la moneda equivocada.
 
-Para el Digital Worker hay que hacer una aclaración. La metodología no dice que comparta estado entre sesiones ni que siga avances por su cuenta. Así que esto es una propuesta mía: el tablero lo mantenés vos y se lo pegás.
+El momento es la fase cinco, el chequeo de preparación, antes de dar el SPEC por listo. Y después lo usás en la fase seis, cuando revisás el flowSpec contra el SPEC. El Digital Worker puede señalar dónde ve riesgo, pero el nivel lo decidís vos, y con el cliente cuando el impacto es de negocio. Su puntaje sobre algo que generó él mismo es una opinión, no un control.
 
-Sirve cuando la integración tiene más de un pipeline o más de una persona. El momento de armarlo es la fase tres, apenas aprobás la topología. Una fila por pipeline. En la fase cuatro, cada fila escribe su contrato: qué entrega, con qué campos y qué pasa ante un error. Y en la fase seis, antes de generar o regenerar, mirás si cambió algo de lo que esa pieza depende. El Digital Worker puede proponer límites y dependencias. Los dueños, la aprobación y el comportamiento ante errores los decidís vos.
+El pedido que sale mal es algo así: revisá el SPEC de pedidos y decime si está todo bien. Con eso no le estás diciendo dónde mirar, y la respuesta no te ayuda a decidir dónde mirar vos.
 
-Veamos el pedido que sale mal. Algo así: ahora hacé el pipeline que manda los pedidos al ERP, el otro lo está viendo Sofi, asumí que te va a pasar los pedidos bien. Ahí la dependencia queda escondida, y el Digital Worker puede completar el contrato de Sofi con supuestos y seguir como si fueran hechos.
+El pedido bueno, que es una propuesta mía, usa el comando de revisión del SPEC para construcción y le agrega una tabla. Una fila por cada paso que lee o modifica datos: alta de cliente, alta de pedido, factura, cobro, aviso al vendedor. Para cada uno, qué puede estar mal y si eso se apoya en un dato con fuente o en un supuesto. Qué pasa si está mal. Cómo nos enteraríamos. Y qué escenario de prueba lo detecta. Si no hay forma de enterarse, que lo diga. Y que no ponga el nivel de riesgo.
 
-El pedido bueno pega el tablero y dice cuatro cosas distintas. Primero, qué pieza se trabaja y que las otras no se tocan. Segundo, que liste qué necesita del contrato de la pieza anterior, separando lo confirmado de lo supuesto. Tercero, que redacte las preguntas para quien tiene esa pieza. Y cuarto, que al terminar devuelva la fila actualizada con notas para quien sigue.
+Donde el impacto es alto, cerrá el comportamiento. Por ejemplo: si el ERP no confirma el alta de la factura, el pipeline tiene que consultar si ya existe antes de reintentar, y si no puede saberlo, mandarla a revisión manual.
 
-Si hay un caso que cambia el comportamiento, cerralo con una frase precisa. Por ejemplo: si llega un pedido sin identificador de cliente, el pipeline no lo crea en el ERP y lo manda a revisión manual.
+Después repartís. Impacto alto y nadie se enteraría: revisión a fondo, campo por campo. Impacto alto pero el error salta solo: verificás el camino de error y quién recibe el aviso. Impacto bajo y visible: una mirada rápida.
 
-Ahora las señales de alerta. Si diseña con campos que nadie confirmó, pedile la fuente de cada uno. Si se pone a rediseñar la pieza de otra persona o reabre una topología aprobada sin un conflicto real, frenalo y pedile que describa el conflicto sin resolverlo. Si marca algo como hecho sin verificar, definí antes qué quiere decir hecho: contrato escrito y casos de prueba revisados. Para ver si el SPEC está listo para construir, tenés el comando de revisión. Y si el contrato cambió, corregí el SPEC y regenerá, sin parchear el pipeline.
+Señales de alerta. Si la tabla no distingue nada y todo suena igual de grave, pedile que ordene las filas de peor a mejor y justifique las tres primeras. Si una fila no tiene fuente, pedile que marque si es hecho o supuesto. Si dice que se detecta por logs y nada más, preguntá qué se loguea, qué alerta se dispara y a quién le llega. Y si el chequeo da que pasa, pero vos tenés un paso sin forma de detectar el error, no lo cierres. Pedile criterio, evidencia y corrección exacta.
 
-Dos trucos, también como propuesta. Uno: versioná los contratos, para que cada pieza anote contra qué versión se diseñó. Dos: acordate de que el tablero no es un candado. Avisa quién tiene cada cosa, pero no impide que dos personas la tomen a la vez. Que cada fila la edite una sola.
+Un truco: cuando algo tiene mucho riesgo, no siempre hay que revisar más. Podés mover un factor. Bajás la probabilidad dándole el payload real o la tabla de mapeo. Bajás el impacto con un tope de monto o una aprobación humana. Subís la detectabilidad con una prueba o una alerta. Eso se escribe en el SPEC y se regenera. No parchees el pipeline.
 
-El ejercicio lleva diez minutos. Tomá una integración de dos pipelines o más, propia o de un cliente, y completá la tabla. Después buscá una dependencia que hoy solo viva en la cabeza de alguien, del tipo cuando termines avisame. Pedile al Digital Worker qué necesita la pieza que depende y qué está suponiendo. Cada supuesto tiene que terminar convertido en una pregunta con dueño.
+Otro: antes de mirar la tabla del Digital Worker, anotá tus tres pasos más riesgosos. Lo que vio solo uno de los dos es lo primero para conversar.
 
-Si al terminar podés pasarle el tablero a un colega y entiende qué puede tomar y qué está esperando, está funcionando.
+El ejercicio son diez minutos. Tomá un SPEC tuyo o de un cliente y elegí cinco pasos que lean o modifiquen datos. Puntuá cada uno en bajo, medio o alto en los tres factores. Para el peor, escribí qué factor vas a mover y cómo. Y si estás con un cliente, hacé esta pregunta por cada paso: si esto sale mal un viernes a la noche, quién se entera y cuándo.
+
+Feliz Navidad, Martín.

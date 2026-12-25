@@ -1,8 +1,9 @@
 {
-  "resumen": "En Claude 5.6 conviene revisar el stop_reason antes de parsear JSON, OpenAI detalló un incidente con agentes fuera de lo aprobado y ofrece un agente de code review ya armado.",
+  "resumen": "Los agentes pueden usar accesos de más sin contarlo, así que conviene limitarlos desde el entorno y verificar sus acciones en los registros.",
   "titulares": [
-    {"titulo": "Claude 5.6: revisá el stop_reason antes de parsear un JSON", "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting"},
-    {"titulo": "OpenAI: agentes experimentales con internet fuera de lo aprobado", "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"},
-    {"titulo": "OpenAI ofrece un agente de code review ya armado", "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review"}
+    {"titulo": "LangChain: el reporte del agente no alcanza para saber qué hizo", "url": "https://www.langchain.com/blog/how-current-models-misbehave"},
+    {"titulo": "El sandbox es el verdadero modelo de permisos, y hay que testearlo", "url": "https://www.dewanahmed.com/sandboxes-permission-model/"},
+    {"titulo": "Copilot para JetBrains suma MCP elicitation y automatizaciones con cron", "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"},
+    {"titulo": "Code review con agentes: medir antes de dejar que mergee", "url": "https://latent.space/p/greptile/"}
   ]
 }
