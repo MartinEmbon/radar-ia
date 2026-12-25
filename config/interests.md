@@ -3,7 +3,7 @@
 Martín, desde Argentina. Lee en español; las fuentes pueden estar en inglés.
 
 ## Trabajo
-- **Field Delivery Engineer en Digibee**, plataforma de integración nativa de IA (iPaaS).
+- **Forward Deployed Engineer en Digibee**, plataforma de integración nativa de IA (iPaaS).
   Le importa: integración empresarial, agentes de IA en producción, "digital workers"
   (agentes que ejecutan procesos de negocio de punta a punta), MCP y protocolos de agentes
   (A2A, etc.), orquestación, gobernanza y observabilidad de agentes, y cómo compiten o se
