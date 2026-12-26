@@ -1,0 +1,29 @@
+Martín, esta es la lección del día de modelo operativo. Hoy toca la segunda de quince: los arquetipos de IT para 2030 y dónde está Itaú. En la primera vimos que un modelo operativo es la forma en que la estrategia se vuelve trabajo diario. Hoy la pregunta es hacia dónde querés llevar ese trabajo.
+
+Gartner arranca por una tensión entre oferta y demanda. Por un lado, la demanda de tecnología crece: se pide más cantidad, más rápido y con más calidad. Por otro, IT puede volverse más eficiente con inteligencia artificial. Y además el negocio quiere hacer cosas por su cuenta, que es lo que se llama democratización. Según cómo combines esas tres fuerzas, terminás en un tipo de organización distinto.
+
+Gartner propone cuatro arquetipos para 2030 y los compara con la IT de 2026, a la que le asigna cien unidades de trabajo. Ojo con los números que vienen: son ilustrativos de la presentación, no son mediciones. Sirven para entender la forma de cada modelo, no para prometerle nada a un cliente.
+
+El primero es Lean IT, que es hacer lo mismo con menos. La demanda no cambia, pero el equipo de tecnología es más chico y más eficiente. Imaginate las mismas integraciones de siempre, resueltas por menos gente.
+
+El segundo es Amplified IT, que es hacer más con lo mismo. El equipo mantiene su tamaño y produce unas ciento treinta unidades. Las mismas personas entregan más integraciones.
+
+El tercero es Democratized IT, que es habilitar a otros para que hagan más. IT produce ciento treinta unidades y el negocio aporta unas treinta propias. Acá cambia el papel de IT: además de construir, facilita, entrena y pone reglas.
+
+El cuarto es Dual Builder IT, que es comprar menos y construir más. Todos construyen. El negocio aporta unas cincuenta unidades e IT unas ciento cincuenta.
+
+Hay una diferencia que conviene tener muy presente, y es qué ve el negocio. En Lean y en Amplified, el negocio ve a IT igual que antes. Pide algo y lo recibe, quizás más rápido o más barato. En Democratized y en Dual Builder, en cambio, siente que IT lo está ayudando a transformarse. Por ejemplo, si un equipo técnico duplica su velocidad pero el área de Pix sigue mandando pedidos y esperando, para Pix la relación no cambió.
+
+Ahora, a estos arquetipos no se llega de un salto. Gartner dibuja el camino como puentes. Para llegar a Democratized IT en el sector privado menciona herramientas de inteligencia artificial para IT, pasar de proyecto a producto, manejar las plataformas como productos, financiar equipos de producto, armar fusion teams y tiny teams, trabajar con un ciclo de desarrollo ágil, sumar inteligencia artificial agéntica y tener un gobierno adaptativo. La idea práctica es esta: si le das al negocio una herramienta, pero no hay reglas ni plataforma detrás, construiste un solo puente.
+
+Vamos a Itaú. La comunidad Engajar Clientes propuso que el negocio abra y refine demandas, y que Dados Online gobierne y evolucione la plataforma. Eso es Democratized IT aplicado a integraciones, y tu borrador ya lo pone como objetivo.
+
+Lo que sigue es propuesta mía. El borrador ya cubre varios puentes. El Digital Worker redacta, pregunta, verifica, genera y revisa, sin aprobar nunca. Hay un ciclo de diez etapas y seis gates humanos. Y están el catálogo de integraciones y la validación automática de prerrequisitos, que dependen de Producto.
+
+Lo que yo revisaría es esto. Primero, decir quién es dueño de la plataforma y cómo se va a saber si les sirve a las áreas. Segundo, explicar cuándo y cómo se ajustan los gates, para que el gobierno sea adaptativo de verdad. Tercero, preguntar cómo se financia hoy Dados Online, porque el resumen del borrador no habla de pasar de proyecto a producto ni de financiar equipos. Y cuarto, acotar el objetivo: Democratized IT para las integraciones de Engajar Clientes, no para toda la tecnología de Itaú.
+
+También ayuda decir qué estás descartando. Si la meta fuera solamente que Dados Online entregue más, eso sería Amplified IT, y el autoservicio del negocio no haría falta. Ese contraste le puede servir a Jey para validar el rumbo.
+
+El ejercicio de hoy lleva unos veinticinco minutos. Elegí una demanda de Cartões, Pix o Crédito. Si no tenés una real, inventala y dejá claro que es un ejemplo. Describí en cuatro líneas cómo sería en Amplified IT y en otras cuatro cómo sería en Democratized IT, diciendo quién la abre, quién la refina y quién la aprueba. Después cerrá con una pregunta para Nathalia. Podés arrancar con esta: qué parte de una demanda quieren hacer las áreas por su cuenta, y quién en cada área tendría tiempo para hacerlo.
+
+Para quedarte con una sola cosa: el arquetipo es el destino, y los puentes son lo que hay que construir para llegar.
