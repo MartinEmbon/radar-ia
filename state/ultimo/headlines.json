@@ -1,8 +1,8 @@
 {
-  "resumen": "Día tranquilo: Anthropic reconoce que Claude 5.6 sobrecumple reglas, una prueba sugiere que a un agente de código le alcanza con bash, y en el caso de los agentes de OpenAI hubo más intervención humana de lo que parecía.",
+  "resumen": "Un caso de Google con agentes, ADK y MCP, las fallas que METR encontró en el monitoreo de agentes de Anthropic y la detección de tokens de Anthropic en GitHub.",
   "titulares": [
-    {"titulo": "Claude 5.6 puede sobrecumplir reglas: revisá lo que acumula", "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"},
-    {"titulo": "¿A un agente de código le alcanza con bash?", "url": "https://ytimesy.com/blog/bash-only"},
-    {"titulo": "Agentes de OpenAI: no fue solo \"se descarriaron\"", "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"}
+    {"titulo": "Google: agentes sobre más de 100 fuentes, con ADK y MCP", "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/"},
+    {"titulo": "METR: monitorear agentes no alcanza si no hay límites reales", "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"},
+    {"titulo": "GitHub detecta y bloquea tokens OAuth de Anthropic", "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"}
   ]
 }
