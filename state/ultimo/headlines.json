@@ -1,8 +1,8 @@
 {
-  "resumen": "Un caso de Google con agentes, ADK y MCP, las fallas que METR encontró en el monitoreo de agentes de Anthropic y la detección de tokens de Anthropic en GitHub.",
+  "resumen": "Claude Desktop traía un chequeo oculto del equipo (ya retirado en las versiones nuevas), FastAPI suma MCP sin autenticación por defecto y Vercel rutea modelos automáticamente.",
   "titulares": [
-    {"titulo": "Google: agentes sobre más de 100 fuentes, con ADK y MCP", "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/"},
-    {"titulo": "METR: monitorear agentes no alcanza si no hay límites reales", "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"},
-    {"titulo": "GitHub detecta y bloquea tokens OAuth de Anthropic", "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"}
+    {"titulo": "Claude Desktop tenía un chequeo oculto del equipo: actualizá y revisá instalaciones", "url": "https://vallettasoftware.com/blog/post/is-claude-desktop-safe"},
+    {"titulo": "FastAPI ahora expone MCP, pero sin autenticación por defecto", "url": "https://fastapi.tiangolo.com/tutorial/mcp/"},
+    {"titulo": "Vercel AI Gateway elige el modelo según la dificultad del pedido", "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"}
   ]
 }

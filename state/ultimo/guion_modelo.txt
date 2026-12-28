@@ -1,33 +1,29 @@
-Martín, esta es la lección del día de modelo operativo. Es la lección tres, la tercera de quince: cuánto se delega en los agentes, o los cuatro tipos de equipo.
+Martín, esta es la lección del día de modelo operativo. Hoy toca la lección cuatro, roles comprimidos. Es la cuarta de quince en el track. Ayer viste cuánto trabajo se delega en los agentes. La pregunta de hoy sale de ahí: si los agentes hacen una parte del trabajo, qué pasa con los roles de las personas.
 
-En la lección anterior viste hacia dónde puede ir una organización de tecnología, y que lo que propone la comunidad Engajar Clientes se parece a lo que Gartner llama Democratized IT: tecnología habilita para que el negocio haga más. Hoy bajamos un nivel. La pregunta es: dentro de un equipo, cuánto trabajo hacen las personas y cuánto hacen los agentes.
+La idea central es simple. Con inteligencia artificial, los límites entre roles se borran. Varios roles de un equipo ágil se juntan en menos roles, y cada uno tiene más alcance. Gartner lo muestra con el caso de una empresa, CBRE.
 
-Lo primero es que delegar no es un sí o un no. Hay escalones. No es lo mismo que un agente redacte un borrador que después una persona ejecuta, a que el agente ejecute solo y alguien mire de vez en cuando. Gartner describe cuatro tipos de fusion team, que son equipos que mezclan gente del negocio y de tecnología. Vamos de menos delegación a más.
+Pensá en un equipo ágil de siempre. Hay alguien que investiga qué necesita el usuario y alguien que diseña la experiencia. En el equipo nuevo, esas dos cosas las hace una sola persona, el product designer. Define los recorridos del usuario, le da ese contexto a la inteligencia artificial y valida que lo que sale se pueda usar.
 
-El primero se llama end to end, o sea de punta a punta. Las personas interpretan, ejecutan y gestionan. Puede haber agentes, pero el trabajo lo llevan las personas. El ejemplo de Gartner es la adjudicación de siniestros en un seguro.
+El product manager y el arquitecto de soluciones se juntan en el product architect. Es dueño de los objetivos y las prioridades, define la arquitectura y traduce necesidades a planos técnicos.
 
-El segundo es design and control, diseñar y controlar. Tecnología define las restricciones y gobierna a escala. Es decir, pone los límites dentro de los cuales se trabaja y se ocupa de que se cumplan. El ejemplo de Gartner es inversiones.
+El product owner y el desarrollador se juntan en el product engineer. Traduce la intención del negocio a lógica que se pueda ejecutar, orquesta agentes y revisa lo que la inteligencia artificial produce. Te pongo un ejemplo mío. El negocio dice: quiero avisarle al cliente cuando se rechaza un pago. El product engineer lo convierte en una regla clara, con qué la dispara y hasta dónde llega, hace que los agentes la construyan y revisa el resultado.
 
-El tercero es flexible intervention, intervención flexible. Los agentes ejecutan, y tecnología adapta e interviene. El ejemplo es la reposición de inventario.
+El quality engineer pasa a ser quality and context engineer. Y el scrum master sigue siendo scrum master, con foco en las dependencias entre equipos, los riesgos de entrega y la alineación. O sea que no todo se fusiona.
 
-El cuarto es define and delegate, definir y delegar. Los agentes ejecutan con una supervisión mínima de tecnología. El ejemplo son los turnos de personal.
+En CBRE, después del cambio, quedaron equipos de tres a cuatro personas con agentes. El product architect y el scrum master se comparten entre varios equipos. Y abajo hay equipos de plataforma que dan soporte. Esto importa: un equipo chico funciona porque no tiene que resolver todo solo.
 
-Gartner agrupa los dos primeros como equipos tradicionales que usan agentes, y los dos últimos como tiny teams, o sea equipos muy chicos apoyados en agentes.
+Gartner agrega que los equipos se diseñan por habilidades, no por roles. En la práctica, en lugar de preguntar quién es el analista, preguntás quién conoce las reglas del negocio y quién puede darse cuenta de que una respuesta de la inteligencia artificial está mal.
 
-Para elegir se miran tres cosas. Una es la complejidad de los requisitos: cuánto hay que interpretar antes de hacer. Otra es el perfil de riesgo. La tercera es el control del comportamiento del agente: cuánto se puede acotar lo que va a hacer.
+El rol nuevo que más importa es el quality and context engineer. No solo prueba. También cuida el contexto que recibe la inteligencia artificial: los datos, las reglas y la memoria. Imaginate que una regla vieja queda guardada. La inteligencia artificial la puede repetir en casos nuevos sin que nadie lo note. Alguien tiene que decidir qué entra en la memoria de la organización y qué no, y este rol es la respuesta natural a esa pregunta.
 
-La idea para llevarte es esta: cuanto más control tengas sobre el comportamiento del agente, más podés delegar. Un ejemplo mío: si hay reglas probadas que frenan una salida incorrecta antes de que avance, podés soltar más. Si todo depende de que alguien lea con atención lo que salió, conviene soltar menos.
+Ahora, Itaú. Lo que sigue es una propuesta. En tu borrador, el trabajo del analista que traducía requisitos se reparte en dos. El dueño de negocio pone la intención y las reglas, y el ingeniero de integración revisa lo que genera el Digital Worker.
 
-Acá va una advertencia. En la tabla de tus notas, el riesgo sube junto con la delegación: el tipo que más delega aparece con riesgo alto. Uno esperaría lo contrario, y las notas no explican qué mide exactamente esa columna. Puede que sea tolerancia al riesgo, pero eso es una hipótesis mía. Antes de usarla con Jey o con Itaú, revisá la lámina original.
+Si lo comparás con el mapa de Gartner, el ingeniero de integración se parece al product engineer, y el arquitecto de integración se parece al product architect. Se parecen, no son lo mismo. Por ejemplo, el borrador no le asigna al arquitecto los objetivos y las prioridades. El quality and context engineer sí aparece tal cual, aprueba lo que entra a la memoria y hay curaduría cada dos semanas. Eso está en línea con la lección.
 
-La segunda idea importante es que no se elige un tipo para toda la empresa. Se elige por tipo de trabajo. Una misma organización puede combinar varios.
+A mi criterio, faltan tres cosas. Primero, las habilidades de cada rol: qué tiene que saber hacer, quién puede hacerlo hoy y qué le falta. Sobre todo, quién en Dados Online puede ser quality and context engineer. Segundo, qué roles son compartidos: si el arquitecto atiende a una sola área o a Cartões, Pix y Crédito a la vez. Tercero, quién sigue las dependencias y los riesgos entre equipos. La lista de roles no tiene scrum master. No hace falta crear el puesto, pero sí que esa tarea tenga dueño.
 
-Ahora Itaú. Lo que sigue incluye propuestas mías. Para integraciones críticas de un banco, el objetivo realista es design and control: el negocio refina la demanda con el Digital Worker y Dados Online aprueba en los gates, que son los puntos donde una persona decide si el trabajo avanza. Tu borrador ya tiene seis: entendimiento, preparación, topología, revisión, producción y curaduría. Y tiene una regla clara: el Digital Worker redacta, pregunta, verifica, genera y revisa, pero nunca aprueba. Esa es una forma concreta de decir que tecnología pone las restricciones y gobierna.
+Y un cuidado al presentarlo. Yo mostraría los roles como responsabilidades con sus habilidades, aclarando que no son puestos nuevos uno por uno. Jey pidió que la estructura con roles comprimidos se alcance de forma iterativa, así que no hace falta llegar de golpe.
 
-Lo que yo le sumaría es una clasificación de demandas. El borrador nombra un tipo de equipo como objetivo, y la lección dice que se elige por tipo de trabajo. Podrías tener una tabla simple: qué clase de integración es, qué tipo de equipo le toca y qué gates aplican.
+Cerramos con el ejercicio, de unos veinte minutos. Armá una tabla con cinco responsabilidades: decir la intención y las reglas, aprobar la topología, revisar lo que genera el Digital Worker, aprobar lo que entra a la memoria, y seguir dependencias y riesgos entre áreas. Para cada una anotá el rol del borrador, la habilidad que exige, quién lo hace hoy y si es dedicado o compartido. Lo que no sepas, marcalo a confirmar.
 
-También sumaría criterios para subir de tipo. Para casos simples y repetidos, más adelante puede llegar la intervención flexible. Antes pediría evidencia: varios casos del mismo patrón, poco retrabajo después de la aprobación y reglas de preparación ya probadas. Los umbrales habría que acordarlos.
-
-Y diría qué pasa con lo muy complejo. Si una demanda pide mucha interpretación y el control sobre el agente todavía es bajo, se parece más al primer tipo: las personas llevan el trabajo y el Digital Worker asiste. Decirlo evita que alguien espere autoservicio donde no corresponde.
-
-Vamos al ejercicio, que lleva unos veinte minutos. Elegí tres demandas de Cartões, Pix o Crédito. Si no tenés reales, inventalas y anotá que son ejemplos. Para cada una escribí la complejidad, qué pasa si sale mal, cuánto control hay hoy sobre el agente, qué tipo de equipo le pondrías y qué haría falta para delegar más. Cerrá con una pregunta para Nathalia: qué demandas se repiten casi iguales y cuáles necesitan discusión cada vez. Esa respuesta te va a ayudar a decidir por dónde empezar a delegar.
+Y llevate una pregunta para Nathalia: hoy, cuando cambia una regla de negocio, quién se entera y quién actualiza lo que el equipo usa como referencia. La respuesta te va a mostrar si el cuidado del contexto ya tiene dueño.
