@@ -1,29 +1,33 @@
-Martín, esta es la lección del día de modelo operativo. Hoy toca la lección cuatro, roles comprimidos. Es la cuarta de quince en el track. Ayer viste cuánto trabajo se delega en los agentes. La pregunta de hoy sale de ahí: si los agentes hacen una parte del trabajo, qué pasa con los roles de las personas.
+Martín, esta es la lección del día de modelo operativo. Hoy toca la quinta de quince: Team Topologies, primera parte. Vamos a ver cuatro tipos de equipo y una idea que ordena todo lo demás, la carga cognitiva.
 
-La idea central es simple. Con inteligencia artificial, los límites entre roles se borran. Varios roles de un equipo ágil se juntan en menos roles, y cada uno tiene más alcance. Gartner lo muestra con el caso de una empresa, CBRE.
+Team Topologies es un libro de Matthew Skelton y Manuel Pais, publicado en dos mil diecinueve. Es la referencia más usada para organizar equipos de tecnología que buscan que el trabajo fluya rápido.
 
-Pensá en un equipo ágil de siempre. Hay alguien que investiga qué necesita el usuario y alguien que diseña la experiencia. En el equipo nuevo, esas dos cosas las hace una sola persona, el product designer. Define los recorridos del usuario, le da ese contexto a la inteligencia artificial y valida que lo que sale se pueda usar.
+Empecemos por la ley de Conway. Dice que los sistemas terminan pareciéndose a la forma en que se comunica la organización que los construye. Un ejemplo mío: si tres equipos casi no se hablan y cada uno necesita avisarle algo a un cliente, es probable que terminen existiendo tres formas distintas de hacer lo mismo. El sistema copia las distancias que había entre las personas.
 
-El product manager y el arquitecto de soluciones se juntan en el product architect. Es dueño de los objetivos y las prioridades, define la arquitectura y traduce necesidades a planos técnicos.
+De ahí sale la llamada maniobra inversa de Conway. En lugar de aceptar el sistema que salga de los equipos que ya tenés, primero decidís qué arquitectura querés y después armás los equipos a su medida. Si querés que cada área pueda cambiar sus integraciones sin frenar a las otras, necesitás que alguien en cada área pueda ocuparse de las suyas.
 
-El product owner y el desarrollador se juntan en el product engineer. Traduce la intención del negocio a lógica que se pueda ejecutar, orquesta agentes y revisa lo que la inteligencia artificial produce. Te pongo un ejemplo mío. El negocio dice: quiero avisarle al cliente cuando se rechaza un pago. El product engineer lo convierte en una regla clara, con qué la dispara y hasta dónde llega, hace que los agentes la construyan y revisa el resultado.
+La segunda idea es la carga cognitiva. Un equipo solo puede manejar cierta cantidad de cosas a la vez: dominios de negocio, herramientas, sistemas. Si le cargás demasiado, se vuelve lento. Pensá en un equipo que tiene que dominar sus reglas de negocio y además operar la infraestructura, definir la seguridad y mantener los estándares. Aunque la gente sea muy buena, va a saltar de tema en tema. Por eso diseñar equipos es, en buena parte, limitar lo que cada uno tiene que tener en la cabeza.
 
-El quality engineer pasa a ser quality and context engineer. Y el scrum master sigue siendo scrum master, con foco en las dependencias entre equipos, los riesgos de entrega y la alineación. O sea que no todo se fusiona.
+Con eso, el libro propone cuatro tipos de equipo.
 
-En CBRE, después del cambio, quedaron equipos de tres a cuatro personas con agentes. El product architect y el scrum master se comparten entre varios equipos. Y abajo hay equipos de plataforma que dan soporte. Esto importa: un equipo chico funciona porque no tiene que resolver todo solo.
+El primero es el alineado a un flujo de valor, en inglés stream aligned. Se ocupa de un producto o de un tipo de cliente. Por ejemplo, el equipo de un producto de pagos. Es el tipo principal, y los otros tres existen para ayudarlo.
 
-Gartner agrega que los equipos se diseñan por habilidades, no por roles. En la práctica, en lugar de preguntar quién es el analista, preguntás quién conoce las reglas del negocio y quién puede darse cuenta de que una respuesta de la inteligencia artificial está mal.
+El segundo es el equipo habilitador, o enabling. Son especialistas que ayudan a otro equipo a aprender algo nuevo, por un tiempo, y después se retiran. Por ejemplo, alguien que enseña a trabajar con agentes y se va cuando el equipo ya puede solo.
 
-El rol nuevo que más importa es el quality and context engineer. No solo prueba. También cuida el contexto que recibe la inteligencia artificial: los datos, las reglas y la memoria. Imaginate que una regla vieja queda guardada. La inteligencia artificial la puede repetir en casos nuevos sin que nadie lo note. Alguien tiene que decidir qué entra en la memoria de la organización y qué no, y este rol es la respuesta natural a esa pregunta.
+El tercero es el de subsistema complicado. Se ocupa de una parte que pide conocimiento muy especializado, como podría ser un motor de cálculo de riesgo. La idea es que los demás no tengan que aprender todo eso para usarlo.
 
-Ahora, Itaú. Lo que sigue es una propuesta. En tu borrador, el trabajo del analista que traducía requisitos se reparte en dos. El dueño de negocio pone la intención y las reglas, y el ingeniero de integración revisa lo que genera el Digital Worker.
+El cuarto es el equipo de plataforma. Ofrece servicios internos que los otros usan en autoservicio, para bajarles la carga. Por ejemplo, plantillas y un catálogo listos para usar, sin tener que pedir ayuda cada vez.
 
-Si lo comparás con el mapa de Gartner, el ingeniero de integración se parece al product engineer, y el arquitecto de integración se parece al product architect. Se parecen, no son lo mismo. Por ejemplo, el borrador no le asigna al arquitecto los objetivos y las prioridades. El quality and context engineer sí aparece tal cual, aprueba lo que entra a la memoria y hay curaduría cada dos semanas. Eso está en línea con la lección.
+Ahora llevémoslo a Itaú. Lo que sigue en parte sale de las notas y en parte es propuesta mía. El mapeo de las notas es este: Cartões, Pix y Crédito son los equipos alineados al flujo. Dados Online es el equipo de plataforma. Y el FDE de Digibee, o sea tu lugar, funciona como equipo habilitador. El borrador ya te presenta así, como algo temporal.
 
-A mi criterio, faltan tres cosas. Primero, las habilidades de cada rol: qué tiene que saber hacer, quién puede hacerlo hoy y qué le falta. Sobre todo, quién en Dados Online puede ser quality and context engineer. Segundo, qué roles son compartidos: si el arquitecto atiende a una sola área o a Cartões, Pix y Crédito a la vez. Tercero, quién sigue las dependencias y los riesgos entre equipos. La lista de roles no tiene scrum master. No hace falta crear el puesto, pero sí que esa tarea tenga dueño.
+A mi criterio, al borrador le faltan algunas cosas. La primera es la carga del negocio. Con el autoservicio, las áreas suman una tarea: abrir y refinar demandas con el Digital Worker. Hay que preguntar quién lo va a hacer y con qué tiempo. Si nadie lo tiene, el autoservicio queda en el papel.
 
-Y un cuidado al presentarlo. Yo mostraría los roles como responsabilidades con sus habilidades, aclarando que no son puestos nuevos uno por uno. Jey pidió que la estructura con roles comprimidos se alcance de forma iterativa, así que no hace falta llegar de golpe.
+La segunda es la carga de Dados Online. Pasar a ser plataforma, aprobar gates y cuidar lo que entra a la memoria puede convertir al equipo en un cuello de botella. Conviene escribir todo lo que se le pide y ver qué se le saca a cambio.
 
-Cerramos con el ejercicio, de unos veinte minutos. Armá una tabla con cinco responsabilidades: decir la intención y las reglas, aprobar la topología, revisar lo que genera el Digital Worker, aprobar lo que entra a la memoria, y seguir dependencias y riesgos entre áreas. Para cada una anotá el rol del borrador, la habilidad que exige, quién lo hace hoy y si es dedicado o compartido. Lo que no sepas, marcalo a confirmar.
+La tercera: el borrador nombra al arquitecto y al ingeniero de integración, pero el resumen no dice si trabajan dentro de Dados Online o asignados a un área. Eso cambia bastante cómo se comunican los equipos y, por Conway, cómo van a quedar las integraciones.
 
-Y llevate una pregunta para Nathalia: hoy, cuando cambia una regla de negocio, quién se entera y quién actualiza lo que el equipo usa como referencia. La respuesta te va a mostrar si el cuidado del contexto ya tiene dueño.
+Sobre el subsistema complicado, las notas no identifican ninguno en Itaú. Yo no inventaría uno. Preguntaría si existe alguna parte que solo entienda muy poca gente.
+
+Repasemos. Los sistemas copian la comunicación de la organización. La carga cognitiva tiene límite. Hay un equipo principal, el que entrega valor, y otros tres que lo ayudan: el habilitador, el de subsistema complicado y el de plataforma.
+
+El ejercicio de hoy lleva unos veinte minutos. Elegí un área, Cartões, Pix o Crédito, y sumá a Dados Online. Para cada uno anotá cuatro cosas: qué dominios maneja, qué herramientas y sistemas, qué le agrega el modelo nuevo y qué le saca. Lo que no sepas, marcalo como a confirmar. Y cerrá con una pregunta para Nathalia: en el área que elijamos, quién tendría tiempo para refinar las demandas con el Digital Worker, y qué dejaría de hacer para eso.

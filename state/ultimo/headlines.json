@@ -1,8 +1,8 @@
 {
-  "resumen": "Claude Desktop traía un chequeo oculto del equipo (ya retirado en las versiones nuevas), FastAPI suma MCP sin autenticación por defecto y Vercel rutea modelos automáticamente.",
+  "resumen": "Anthropic explicó la prueba oculta en Claude Desktop, hubo una intrusión en sandboxes de Mistral Vibe y AWS tiene en preview agentes gestionados con modelos de OpenAI.",
   "titulares": [
-    {"titulo": "Claude Desktop tenía un chequeo oculto del equipo: actualizá y revisá instalaciones", "url": "https://vallettasoftware.com/blog/post/is-claude-desktop-safe"},
-    {"titulo": "FastAPI ahora expone MCP, pero sin autenticación por defecto", "url": "https://fastapi.tiangolo.com/tutorial/mcp/"},
-    {"titulo": "Vercel AI Gateway elige el modelo según la dificultad del pedido", "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"}
+    {"titulo": "Claude Desktop: Anthropic da su versión oficial y retira la prueba", "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"},
+    {"titulo": "Intrusión en sandboxes del agente Vibe de Mistral", "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"},
+    {"titulo": "AWS: agentes gestionados con OpenAI en Bedrock (preview)", "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html"}
   ]
 }
