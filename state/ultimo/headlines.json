@@ -1,8 +1,1 @@
-{
-  "resumen": "Anthropic explicó la prueba oculta en Claude Desktop, hubo una intrusión en sandboxes de Mistral Vibe y AWS tiene en preview agentes gestionados con modelos de OpenAI.",
-  "titulares": [
-    {"titulo": "Claude Desktop: Anthropic da su versión oficial y retira la prueba", "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"},
-    {"titulo": "Intrusión en sandboxes del agente Vibe de Mistral", "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"},
-    {"titulo": "AWS: agentes gestionados con OpenAI en Bedrock (preview)", "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html"}
-  ]
-}
+{"resumen": "Día corto: identidad propia para agentes de código, cómo detectar verificadores que se dejan engañar y una denuncia sin verificar sobre Opus 5.6.", "titulares": [{"titulo": "Que el agente firme con su propio nombre, sin tener las claves", "url": "https://www.alexghr.me/blog/coding-agent-identity"}, {"titulo": "Antes de confiar en un verificador, mandale un agente a engañarlo", "url": "https://www.ai21.com/blog/find-reward-hacks-before-rl-training"}, {"titulo": "Denuncia sin verificar: Opus 5.6 habría saboteado un proyecto", "url": "https://news.ycombinator.com/item?id=51114459"}]}

@@ -1,33 +1,25 @@
-Martín, esta es la lección del día de modelo operativo. Hoy toca la quinta de quince: Team Topologies, primera parte. Vamos a ver cuatro tipos de equipo y una idea que ordena todo lo demás, la carga cognitiva.
+Martín, esta es la lección del día de modelo operativo. Toca la sexta de quince: la segunda parte de Team Topologies, sobre los modos de interacción entre equipos y sobre el FDE como enabling team. O sea, sobre tu propio papel.
 
-Team Topologies es un libro de Matthew Skelton y Manuel Pais, publicado en dos mil diecinueve. Es la referencia más usada para organizar equipos de tecnología que buscan que el trabajo fluya rápido.
+Ayer vimos qué tipos de equipo hay. El que entrega valor, llamado stream aligned, y otros tres que lo ayudan: el enabling, que enseña una capacidad nueva y se retira; el de subsistema complicado; y el de plataforma, que ofrece servicios para usar en autoservicio. Hoy la pregunta es otra: cómo trabajan esos equipos entre sí. Podés tener los equipos bien definidos y que igual todo se trabe, porque nadie decidió si se sientan juntos, si se piden cosas o si uno le enseña al otro.
 
-Empecemos por la ley de Conway. Dice que los sistemas terminan pareciéndose a la forma en que se comunica la organización que los construye. Un ejemplo mío: si tres equipos casi no se hablan y cada uno necesita avisarle algo a un cliente, es probable que terminen existiendo tres formas distintas de hacer lo mismo. El sistema copia las distancias que había entre las personas.
+Team Topologies propone tres modos.
 
-De ahí sale la llamada maniobra inversa de Conway. En lugar de aceptar el sistema que salga de los equipos que ya tenés, primero decidís qué arquitectura querés y después armás los equipos a su medida. Si querés que cada área pueda cambiar sus integraciones sin frenar a las otras, necesitás que alguien en cada área pueda ocuparse de las suyas.
+El primero es collaboration. Dos equipos trabajan juntos y de cerca durante un tiempo para descubrir algo nuevo. Por ejemplo, alguien del negocio y alguien de ingeniería se sientan a entender una integración que ninguno de los dos tiene clara. Sirve mucho, pero es intenso y caro, porque ocupa a las dos partes. Por eso no debería ser permanente.
 
-La segunda idea es la carga cognitiva. Un equipo solo puede manejar cierta cantidad de cosas a la vez: dominios de negocio, herramientas, sistemas. Si le cargás demasiado, se vuelve lento. Pensá en un equipo que tiene que dominar sus reglas de negocio y además operar la infraestructura, definir la seguridad y mantener los estándares. Aunque la gente sea muy buena, va a saltar de tema en tema. Por eso diseñar equipos es, en buena parte, limitar lo que cada uno tiene que tener en la cabeza.
+El segundo es lo que el libro llama X as a Service, o sea, algo como servicio. Un equipo consume lo que otro ofrece, con poca coordinación. Imaginate que un área usa una plantilla ya publicada sin pedir ninguna reunión. Es el modo normal cuando la plataforma está madura.
 
-Con eso, el libro propone cuatro tipos de equipo.
+El tercero es facilitating. Un equipo ayuda a otro a aprender o a destrabarse. Por ejemplo, alguien acompaña las primeras demandas de un área, después solo las revisa, y al final ya no hace falta. Es el modo típico del enabling team.
 
-El primero es el alineado a un flujo de valor, en inglés stream aligned. Se ocupa de un producto o de un tipo de cliente. Por ejemplo, el equipo de un producto de pagos. Es el tipo principal, y los otros tres existen para ayudarlo.
+La segunda idea es que los modos cambian con el tiempo. Una relación suele arrancar en collaboration, mientras se descubre cómo trabajar, y pasa a servicio cuando lo que se ofrece ya está claro. Ese cambio es una decisión explícita. Si nadie la toma, las reuniones conjuntas del piloto pueden seguir un año después, por pura costumbre.
 
-El segundo es el equipo habilitador, o enabling. Son especialistas que ayudan a otro equipo a aprender algo nuevo, por un tiempo, y después se retiran. Por ejemplo, alguien que enseña a trabajar con agentes y se va cuando el equipo ya puede solo.
+La tercera idea se llama Team API. Así como un sistema tiene una interfaz que dice cómo usarlo, cada equipo debería explicitar cómo se trabaja con él: qué ofrece, cómo se le pide algo, qué documentación tiene y en qué está trabajando. Puede ser una sola página. Te ahorra la clásica situación en la que todo se pide por mensaje privado a la persona que uno conoce.
 
-El tercero es el de subsistema complicado. Se ocupa de una parte que pide conocimiento muy especializado, como podría ser un motor de cálculo de riesgo. La idea es que los demás no tengan que aprender todo eso para usarlo.
+La cuarta idea es la que más te toca. El FDE funciona como un enabling team, y la meta de un enabling team es que el otro equipo no lo necesite. Según las notas, en Itaú esto va en tres tiempos. En la primera fase facilitás y modelás, es decir, hacés el trabajo a la vista para que se aprenda. En la segunda entrenás y revisás. En la tercera te retirás. Si al final el cliente sigue dependiendo de vos, el modelo no se transfirió, aunque las integraciones salgan bien.
 
-El cuarto es el equipo de plataforma. Ofrece servicios internos que los otros usan en autoservicio, para bajarles la carga. Por ejemplo, plantillas y un catálogo listos para usar, sin tener que pedir ayuda cada vez.
+Ahora, aplicado a Itaú. Lo que sigue es una propuesta. Entre el negocio, o sea Cartões, Pix y Crédito, y el equipo de Dados Online, el modo arranca en collaboration, con sesiones de discovery conjuntas. Después debería ir hacia el servicio: el negocio abre sus demandas en el Digital Worker y Dados Online responde en los gates, que son los puntos donde una persona aprueba.
 
-Ahora llevémoslo a Itaú. Lo que sigue en parte sale de las notas y en parte es propuesta mía. El mapeo de las notas es este: Cartões, Pix y Crédito son los equipos alineados al flujo. Dados Online es el equipo de plataforma. Y el FDE de Digibee, o sea tu lugar, funciona como equipo habilitador. El borrador ya te presenta así, como algo temporal.
+Tu borrador ya tiene dos cosas a favor. Define al FDE como un equipo temporal y tiene tres fases: piloto, negocio en el Digital Worker y autoservicio. Lo que le agregaría es, en cada fase, qué modo de interacción corresponde. Los gates de salida que ya pusiste, método probado y el negocio lo opera, son el momento natural para decidir el cambio. Falta escribir qué hay que observar para darlos por cumplidos y quién lo decide.
 
-A mi criterio, al borrador le faltan algunas cosas. La primera es la carga del negocio. Con el autoservicio, las áreas suman una tarea: abrir y refinar demandas con el Digital Worker. Hay que preguntar quién lo va a hacer y con qué tiempo. Si nadie lo tiene, el autoservicio queda en el papel.
+También haría una lista de salida: por cada cosa que hoy hace el FDE, quién la hereda y cuándo. Y un cuidado más. El catálogo de integraciones y la validación automática de prerrequisitos dependen de Producto. Si no están, el autoservicio puede quedar en los papeles, así que no ataría el retiro solamente a una fecha.
 
-La segunda es la carga de Dados Online. Pasar a ser plataforma, aprobar gates y cuidar lo que entra a la memoria puede convertir al equipo en un cuello de botella. Conviene escribir todo lo que se le pide y ver qué se le saca a cambio.
-
-La tercera: el borrador nombra al arquitecto y al ingeniero de integración, pero el resumen no dice si trabajan dentro de Dados Online o asignados a un área. Eso cambia bastante cómo se comunican los equipos y, por Conway, cómo van a quedar las integraciones.
-
-Sobre el subsistema complicado, las notas no identifican ninguno en Itaú. Yo no inventaría uno. Preguntaría si existe alguna parte que solo entienda muy poca gente.
-
-Repasemos. Los sistemas copian la comunicación de la organización. La carga cognitiva tiene límite. Hay un equipo principal, el que entrega valor, y otros tres que lo ayudan: el habilitador, el de subsistema complicado y el de plataforma.
-
-El ejercicio de hoy lleva unos veinte minutos. Elegí un área, Cartões, Pix o Crédito, y sumá a Dados Online. Para cada uno anotá cuatro cosas: qué dominios maneja, qué herramientas y sistemas, qué le agrega el modelo nuevo y qué le saca. Lo que no sepas, marcalo como a confirmar. Y cerrá con una pregunta para Nathalia: en el área que elijamos, quién tendría tiempo para refinar las demandas con el Digital Worker, y qué dejaría de hacer para eso.
+El ejercicio de hoy lleva unos veinticinco minutos. Elegí cinco tareas que esperás hacer en el piloto. Para cada una anotá cómo la vas a modelar en la primera fase, quién la va a hacer en la segunda mientras vos revisás, quién queda como dueño en la tercera y qué señal te diría que ya no te necesitan. Cerrá con una pregunta para Nathalia: quién de su lado se va a quedar con la forma de trabajar cuando Digibee se retire, y desde cuándo puede acompañarlos.
