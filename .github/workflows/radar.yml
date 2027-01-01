@@ -38,7 +38,7 @@ jobs:
       TTS_PROVIDER: ${{ vars.TTS_PROVIDER || 'openai' }}
       OPENAI_TTS_VOICE: ${{ vars.OPENAI_TTS_VOICE || 'ash' }}
       ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
-      # Tracks en pausa (separados por coma): nexosalud, practica, dw, curso, modelo.
+      # Tracks en pausa (separados por coma): nexosalud, practica, dw, curso, modelo, discovery.
       # Para reactivar uno, sacalo de la lista (o definí la variable RADAR_PAUSADOS en el repo).
       PAUSADOS: ${{ vars.RADAR_PAUSADOS || 'nexosalud,practica,dw,curso' }}
 
@@ -77,6 +77,7 @@ jobs:
             echo "DW_NOTE_URL=${NOTE_URL%/*}/Equipos/DW/$DATE.md"
             echo "CURSO_NOTE_URL=${NOTE_URL%/*}/Curso/$DATE.md"
             echo "MODELO_NOTE_URL=${NOTE_URL%/*}/Modelo/$DATE.md"
+            echo "DISCOVERY_NOTE_URL=${NOTE_URL%/*}/Discovery/$DATE.md"
             echo "DATE=$DATE"
             echo "NOTES_DIR=$NOTES_DIR"
             echo "NOTE_URL=$NOTE_URL"
@@ -87,7 +88,7 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ -s "$NOTES_DIR/$DATE.md" ]; then SKIP=true; fi
           echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
           if [ "$SKIP" = true ]; then echo "El radar de $DATE ya existe: esta corrida programada no hace nada."; fi
-          mkdir -p "$NOTES_DIR/Semanal" "$NOTES_DIR/NexoSalud" "$NOTES_DIR/Equipos/DW" "$NOTES_DIR/Curso" "$NOTES_DIR/Modelo" work
+          mkdir -p "$NOTES_DIR/Semanal" "$NOTES_DIR/NexoSalud" "$NOTES_DIR/Equipos/DW" "$NOTES_DIR/Curso" "$NOTES_DIR/Modelo" "$NOTES_DIR/Discovery" work
 
       - uses: actions/setup-python@v5
         if: steps.setup.outputs.skip != 'true'
@@ -180,6 +181,17 @@ jobs:
           bash scripts/run_claude.sh prompts/modelo.md
           if [ -s work/guion_modelo.txt ]; then echo "Modelo operativo: listo"; else echo "Modelo operativo: sin lecciones pendientes"; fi
 
+      - name: 2g. Discovery en vivo (una lección por día)
+        if: steps.setup.outputs.skip != 'true' && !contains(env.PAUSADOS, 'discovery')
+        continue-on-error: true
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MAX_BUDGET_USD: "0.80"
+        run: |
+          bash scripts/run_claude.sh prompts/discovery.md
+          if [ -s work/guion_discovery.txt ]; then echo "Discovery: listo"; else echo "Discovery: sin lecciones pendientes"; fi
+
       - name: 3. Resumen semanal (viernes)
         if: ${{ steps.setup.outputs.skip != 'true' && steps.setup.outputs.weekly == 'true' }}
         continue-on-error: true
@@ -213,6 +225,9 @@ jobs:
           fi
           if [ -s work/guion_modelo.txt ]; then
             python -m radar.tts work/guion_modelo.txt "work/modelo-$DATE.mp3"
+          fi
+          if [ -s work/guion_discovery.txt ]; then
+            python -m radar.tts work/guion_discovery.txt "work/discovery-$DATE.mp3"
           fi
 
       - name: 5. Guardar nota y estado
@@ -286,6 +301,16 @@ jobs:
           python -m radar.telegram --date "$DATE" --name "Modelo operativo" --icon "🧩" \
             --headlines work/headlines_modelo.json --note-url "$MODELO_NOTE_URL" \
             --audio "work/modelo-$DATE.mp3"
+
+      - name: 6f. Enviar Discovery en vivo a Telegram
+        if: ${{ steps.setup.outputs.skip != 'true' && !inputs.skip_telegram && hashFiles('work/headlines_discovery.json') != '' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python -m radar.telegram --date "$DATE" --name "Discovery en vivo" --icon "🎙️" \
+            --headlines work/headlines_discovery.json --note-url "$DISCOVERY_NOTE_URL" \
+            --audio "work/discovery-$DATE.mp3"
 
       - name: 7. Enviar NexoSalud a Telegram (si hubo novedades)
         if: ${{ steps.setup.outputs.skip != 'true' && !inputs.skip_telegram && hashFiles('work/headlines_nexosalud.json') != '' }}
