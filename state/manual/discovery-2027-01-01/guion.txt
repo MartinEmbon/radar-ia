@@ -1,0 +1,37 @@
+Martín, esta es la lección del día de discovery en vivo. Hoy toca la primera de ocho: prepararse para no ponerse nervioso. Es el punto de partida del track, porque todo lo que viene después, las historias, la escucha, las preguntas técnicas, funciona mejor si entrás tranquilo.
+
+La idea central es esta: los nervios bajan con estructura, no con memoria. No necesitás recordar todas las preguntas posibles. Necesitás saber tres cosas: para qué es la reunión, cómo se abre y cómo se cierra. Si el principio y el final están claros, el medio lo podés improvisar.
+
+Pensalo en una reunión de integración. Estás hablando de un flujo de pagos, el cliente menciona un sistema que no conocías, y por un momento perdés el hilo. Si tu plan era acordarte de una lista de treinta preguntas, ahí aparece el pánico. Si tu plan es una estructura, sabés que al final vas a resumir y vas a preguntar qué faltó. Lo que se te escapó en el medio tiene una segunda oportunidad.
+
+Antes de cada reunión, escribí tres cosas.
+
+La primera es el objetivo, en una sola frase. Qué tenés que saber al salir. Por ejemplo: entender qué se quiere resolver y quién decide. Si no podés escribirlo en una frase, todavía no sabés para qué vas.
+
+La segunda son las tres preguntas más importantes, las que si no se responden, la reunión no sirvió. Rob Fitzpatrick, autor de The Mom Test, recomienda tenerlas definidas antes de cada conversación. Por ejemplo: qué pasa hoy, quién decide, y cómo vamos a saber que salió bien.
+
+La tercera son tus hipótesis, lo que creés que pasa. Por ejemplo: creo que el problema es que la información llega tarde. Si el cliente te dice que llega a tiempo pero incompleta, te das cuenta enseguida de que ahí hay algo para explorar. Sin hipótesis escrita, la sorpresa pasa de largo.
+
+Ahora, la apertura. Preparala palabra por palabra, porque el primer minuto es donde más pesan los nervios. Tiene tres partes: te presentás, decís para qué es la reunión y cuánto dura, y pedís permiso para preguntar mucho. La frase es esta: voy a hacer muchas preguntas, algunas pueden parecer obvias; es para no suponer nada.
+
+En portugués sería: vou fazer muitas perguntas, algumas podem parecer óbvias; é para não presumir nada.
+
+Ese permiso baja la presión de los dos lados. Después podés preguntar qué es exactamente un pedido para ellos, sin sentir que quedás mal.
+
+Sobre los roles. Si pueden ser dos, que una persona conduzca y la otra tome notas. Si vas solo, avisá que vas a anotar, y grabá si el cliente lo permite. Podés decir: voy a ir anotando, ¿les molesta si grabo? En portugués: vou anotando, tudo bem se eu gravar? Como trabajás con el Digital Worker, esa grabación y su transcripción pueden ser insumo del discovery.
+
+Y ahora la herramienta de rescate: las metapreguntas, de Gause y Weinberg. Son preguntas sobre la conversación misma. Por ejemplo: ¿te estoy haciendo demasiadas preguntas? ¿Son relevantes? ¿Sos la persona indicada para responder esto? ¿Hay algo que debería estar preguntando y no pregunté?
+
+Cuando te pierdas, usá una. En portugués, la última suena así: tem alguma coisa que eu deveria estar perguntando e não perguntei? Te da tiempo para ordenarte, y la respuesta muchas veces trae un tema que no tenías en el radar.
+
+Vamos a un ejemplo, que es una propuesta mía para practicar. Imaginá una primera reunión con la comunidad Engajar Clientes de Itaú, sobre una integración nueva de Pix. Tu objetivo escrito es salir sabiendo qué quieren resolver y quién decide. Tu hipótesis es que el negocio depende de ingeniería para cada integración y eso lo demora, pero la tenés que confirmar.
+
+Abrís así: soy Martín, de Digibee. Hoy quiero entender el caso, no proponer una solución todavía. Tenemos cuarenta y cinco minutos. Voy a preguntar mucho, incluso cosas que parezcan obvias, para no suponer nada.
+
+Y cerrás así: les resumo lo que entendí y me corrigen. ¿Hay algo que debería haber preguntado?
+
+Con esas dos puntas armadas, lo que pase en el medio es conversación.
+
+Para terminar, el ejercicio. Son quince minutos con tu próxima reunión real. Escribí el objetivo en una frase. Después, las tres preguntas que no pueden quedar sin respuesta y una hipótesis. Después, la apertura y el cierre, palabra por palabra, en el idioma en que va a ser la reunión. Y por último, decilos en voz alta dos veces. Si una frase se te traba, acortala hasta que salga natural.
+
+Eso es todo por hoy. La próxima lección es sobre hablar de su mundo y no de la solución.
