@@ -1,8 +1,9 @@
 {
-  "resumen": "Denuncia sin confirmar de que Claude Desktop mandaba títulos de chats a un proveedor antifraude, lecciones de correr muchos agentes en un repo y un agente de escritorio que permite deshacer pasos.",
+  "resumen": "Codex Desktop subía diffs de Git con analytics apagado, Anthropic respondió por sus incidentes de privacidad y hay un protocolo para que los agentes descubran herramientas.",
   "titulares": [
-    {"titulo": "Claude Desktop: denuncian que los títulos de chats llegaban a Sift", "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"},
-    {"titulo": "Diez agentes en un repo: lo que se rompe es lo compartido", "url": "https://discuss.huggingface.co/t/ten-coding-agents-one-repo-what-breaks-first/194935"},
-    {"titulo": "Bungee: un agente de escritorio que permite rebobinar", "url": "https://github.com/sherwinvishesh/bungee"}
+    {"titulo": "Codex Desktop subía diffs de Git con analytics apagado", "url": "https://github.com/openai/codex/issues/71902"},
+    {"titulo": "Anthropic pide disculpas por los incidentes de privacidad y promete auditorías", "url": "https://threadreaderapp.com/thread/2138823724597948788.html"},
+    {"titulo": "Agentic Resource Discovery 1.0: agentes que descubren herramientas solos", "url": "https://huggingface.co/blog/agentic-resource-discovery"},
+    {"titulo": "Revisión con varios agentes: primero cada uno por separado", "url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness"}
   ]
 }

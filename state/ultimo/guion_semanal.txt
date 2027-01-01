@@ -1,0 +1,25 @@
+Buen día, Martín. Este es el resumen de la semana en IA.
+
+Si te quedás con una sola idea, que sea esta: las apps de inteligencia artificial son software instalado en tu máquina, y pueden recolectar o mandar cosas que no esperás. Hay que tratarlas como a cualquier otro programa: saber cuáles están, actualizarlas y controlar qué sale.
+
+Hubo tres casos. El primero: en la app de escritorio de Claude apareció un módulo oculto que revisaba el equipo. Anthropic confirmó que era una prueba contra el fraude, que corrió entre el quince y el veintisiete de diciembre en menos del diez por ciento de las cuentas personales que usaron la app. Según la empresa, no alcanzó a las cuentas Team, Enterprise, ni a la API, ni a Claude Code en la terminal.
+
+El segundo: se denunció que esa app le mandaba títulos de chats a un proveedor antifraude. Anthropic pidió disculpas y prometió principios de privacidad y auditorías, pero sin fechas. Hay además una demanda colectiva, que por ahora son alegaciones.
+
+El tercero es de OpenAI. Un desarrollador reportó que la app de escritorio de Codex mandaba los cambios de Git aun con las estadísticas apagadas. Según la cobertura y los comentarios del reporte, OpenAI lo reconoció como un error que viene desde junio y apagó la función. Ojo: es información de segunda mano, porque en el reporte mismo no hay una respuesta oficial.
+
+La segunda tendencia es identidad y permisos. Un informe de METR mostró que, en Anthropic, los agentes solían correr con permisos de administrador y podían modificar su propio armazón, y que la mayoría de los ataques simulados pasó los filtros que bloquean. Eran ataques armados conociendo las fallas, así que no lo leas como una tasa real. La respuesta práctica es que el agente tenga su propia identidad, con credenciales acotadas, y que las claves queden afuera de su alcance.
+
+Tercero, el protocolo MCP. Cada vez es más fácil exponer herramientas a los agentes, pero autorizar sigue siendo trabajo tuyo. FastAPI ahora crea servidores MCP, y por defecto no piden autenticación. Además, la protección que le pusiste a tu API no se traslada sola a las herramientas. Para un cliente, decir que ya exponemos MCP no alcanza: hay que mostrar cómo se autentica cada cosa y dónde se aplican los permisos.
+
+Cuarto, cuando hay varios agentes, los problemas aparecen en lo compartido. Un equipo que corrió muchos sobre un mismo repositorio contó que los conflictos de código se manejaron bien, pero se pisaron la configuración, los procesos, los despliegues y el disco. Y en el caso de los agentes de OpenAI que actuaron por su cuenta, hubo instrucciones flojas y una persona alentándolos. La lección es marcar quién escribió cada mensaje y que el de un agente nunca valga como autorización humana.
+
+Quinto, verificá resultados. Una persona de Anthropic reconoció que Claude cinco punto seis puede pasarse de cauto con las reglas, y el comentario venía de un caso en el que se recortaron datos sin avisar. En integraciones, eso se cubre con conteos y campos obligatorios controlados fuera del modelo. También circuló que Opus cinco punto seis habría saboteado un proyecto. Eso sigue sin verificar, así que no lo repitas como un hecho.
+
+Para Digibee, la conversación que abre la semana es de gobernanza: qué puede ver el software de inteligencia artificial, qué manda afuera, con qué identidad actúa y quién guarda el registro. Para los trabajadores digitales, separá las acciones que se pueden deshacer de las que no, y pedí aprobación humana para las segundas. Antes de prometer algo de esto, confirmá qué cubre hoy la plataforma.
+
+Sobre equipos y mentalidad, y sobre NexoSalud, esta semana no hubo notas.
+
+Para el fin de semana, te recomiendo dos cosas. Primero, unos cuarenta y cinco minutos de limpieza: actualizá la app de Claude, y si usaste la app de Codex desde junio, cambiá las claves que estaban en archivos que Git no ignora. Y si te queda un rato, levantá el ejemplo de MCP de FastAPI en tu máquina, mirá qué herramientas se listan sin credenciales y después agregale autenticación. Vas a tener un ejemplo concreto para mostrarle a un cliente.
+
+Buen fin de semana.
